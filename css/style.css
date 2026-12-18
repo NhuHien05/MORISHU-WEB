@@ -1060,3 +1060,4 @@ button.pd-chip:hover{ border-color:#2E8B57; background:#E8F6EC; transform:transl
 .cta-banner .btn.cta-white{ background:#fff !important; color:#0B5E3C !important; border:2px solid #fff; border-radius:999px; font-weight:700; padding:14px 32px; }
 .cta-banner .btn.cta-white:hover{ transform:translateY(-3px); box-shadow:0 10px 20px rgba(0,0,0,.2); }
 @media (max-width:520px){ .pd-thumbs{ display:none; } .pd-card-img{ height:120px; } .pd-card h3{ font-size:.74rem; } }
+button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90deg,#0B5E3C,#2E8B57); border-color:transparent; color:#fff; }

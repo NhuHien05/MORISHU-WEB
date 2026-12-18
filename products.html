@@ -167,6 +167,16 @@
     name.innerHTML = lang()==='vi'?chip.dataset.fvi:chip.dataset.fen;
     document.querySelectorAll('.pd-chip[data-key]').forEach(function(c){c.classList.toggle('active',c===chip);});
     document.querySelectorAll('.pd-thumb').forEach(function(t){t.classList.toggle('active',t.dataset.key===key);});
+    try{history.replaceState(null,'','?flavor='+key);}catch(e){}
+  }
+  var q=new URLSearchParams(location.search).get('flavor');
+  if(q && document.querySelector('.pd-chip[data-key="'+q+'"]')){
+    var ch=document.querySelector('.pd-chip[data-key="'+q+'"]');
+    main.src='images/products/'+q+'.webp'; main.alt='MORISHU '+ch.dataset.fen+' fruit juice';
+    name.setAttribute('data-en',ch.dataset.fen); name.setAttribute('data-vi',ch.dataset.fvi);
+    name.innerHTML=lang()==='vi'?ch.dataset.fvi:ch.dataset.fen;
+    document.querySelectorAll('.pd-chip[data-key]').forEach(function(c){c.classList.toggle('active',c===ch);});
+    document.querySelectorAll('.pd-thumb').forEach(function(t){t.classList.toggle('active',t.dataset.key===q);});
   }
   document.querySelectorAll('.pd-chip[data-key]').forEach(function(c){c.addEventListener('click',function(){select(c.dataset.key);});});
   document.querySelectorAll('.pd-thumb').forEach(function(t){t.addEventListener('click',function(){select(t.dataset.key);});});
