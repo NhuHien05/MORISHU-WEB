@@ -1115,3 +1115,29 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 @media (max-width:1200px){ .pl-card{ flex-basis:calc((100% - 2*22px)/3); } }
 @media (max-width:900px){ .pl-card{ flex-basis:calc((100% - 14px)/2); } .pl-grid{ gap:14px; } }
 .pl-section{ padding-top:46px; }
+
+/* ===== Product detail (single product, Wana-style info sections) ===== */
+.pd-gallery{ position:static; }
+.pd-title{ font-size:clamp(1.9rem,3.2vw,2.6rem); }
+.pf-list{ margin:0 0 24px; padding:0; border:1px solid #DCEFE0; border-radius:18px; overflow:hidden; background:#fff; }
+.pf-row{ display:grid; grid-template-columns:170px 1fr; gap:14px; padding:11px 18px; border-bottom:1px solid #E6F2E9; font-size:.93rem; }
+.pf-row:last-child{ border-bottom:0; }
+.pf-row:nth-child(odd){ background:#F6FBF7; }
+.pf-row dt{ font-weight:600; color:#0B5E3C; margin:0; }
+.pf-row dd{ margin:0; color:#2f4037; }
+.pf-tbd{ color:#8a9b90; font-style:italic; }
+.pf-sec{ padding:44px 0 6px; }
+.pf-head{ margin-bottom:22px; }
+.pf-head h2{ font-family:"Montserrat",sans-serif; font-weight:800; font-size:clamp(1.5rem,2.6vw,2rem); margin:4px 0 0; background:linear-gradient(90deg,#015E12,#2F8A0C,#8CCB04); -webkit-background-clip:text; background-clip:text; color:transparent; width:fit-content; }
+.pf-wide .pf-row{ grid-template-columns:230px 1fr; }
+.pf-nut{ display:grid; grid-template-columns:1.3fr 1fr; gap:28px; align-items:start; }
+.pf-nut .pf-list{ margin:0; }
+.pf-table{ width:100%; border-collapse:separate; border-spacing:0; border:1px solid #DCEFE0; border-radius:18px; overflow:hidden; font-size:.93rem; }
+.pf-table caption{ caption-side:top; text-align:left; font-weight:700; color:#fff; background:linear-gradient(90deg,#0B5E3C,#2E8B57); padding:11px 18px; border-radius:18px 18px 0 0; }
+.pf-table th,.pf-table td{ padding:10px 18px; text-align:left; border-bottom:1px solid #E6F2E9; }
+.pf-table th{ font-weight:600; color:#0B5E3C; } .pf-table tr:last-child th,.pf-table tr:last-child td{ border-bottom:0; }
+.pf-rel{ padding-bottom:36px; }
+.pf-relgrid{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+.pf-relgrid .pl-card{ text-decoration:none; }
+.pf-relgrid .pl-img{ height:240px; }
+@media (max-width:900px){ .pf-nut{ grid-template-columns:1fr; } .pf-relgrid{ grid-template-columns:repeat(2,1fr); gap:14px; } .pf-row,.pf-wide .pf-row{ grid-template-columns:130px 1fr; } }
