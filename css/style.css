@@ -1103,3 +1103,8 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 @media (max-width:1200px){ .pl-grid{ grid-template-columns:repeat(3,1fr); } }
 @media (max-width:900px){ .pl-layout{ grid-template-columns:1fr; } .pl-side{ position:static; } .pl-cats{ flex-direction:row; flex-wrap:wrap; } .pl-cats button{ width:auto; } .pl-side-cta{ display:none; } .pl-grid{ grid-template-columns:repeat(2,1fr); gap:14px; } .pl-img{ height:240px; } }
 @media (max-width:420px){ .pl-img{ height:200px; } }
+.pl-card{ position:relative; cursor:pointer; }
+.pl-body h3 a::after{ content:""; position:absolute; inset:0; z-index:2; }
+.pl-body{ padding:18px 16px 22px; }
+.pl-body h3{ transition:color .25s ease; }
+.pl-card:hover .pl-body h3 a{ color:#2E8B57; }
