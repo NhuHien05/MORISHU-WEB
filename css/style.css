@@ -1580,3 +1580,6 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-band2 .cans img:hover{ transform:translateY(-12px) rotate(0deg); z-index:3; }
 @media (max-width:900px){ .pg-band2-in{ grid-template-columns:1fr; } .pg-band2 .cans{ height:260px; } .pg-band2 .t{ padding-bottom:0; } }
 .cv-list li img{ margin-bottom:0 !important; }
+.pg-cc{ flex-basis:calc((100% - 66px)/4); } @media (max-width:1100px){ .pg-cc{ flex-basis:calc((100% - 22px)/2); } } @media (max-width:640px){ .pg-cc{ flex-basis:100%; } }
+.cv-list{ justify-content:center !important; }
+.cv-list{ grid-template-columns:repeat(4,1fr); max-width:1000px; }
