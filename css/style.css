@@ -1328,3 +1328,22 @@ footer.site-footer .footer-inner{ padding-top:3.6% !important; }
   footer.site-footer .social-row{ margin-top:auto; }
   footer.site-footer .footer-bottom{ flex:0 0 auto; }
 }
+/* v13: nudge text right + hover effects */
+@media (min-width:1251px){
+  footer.site-footer .footer-inner{ padding-left:calc(clamp(20px,3.2vw,56px)) !important; padding-right:calc(24% - 10px) !important; }
+}
+footer.site-footer ul li a, footer.site-footer .footer-contact li, footer.site-footer .footer-contact a, footer.site-footer .footer-bottom a, footer.site-footer .footer-logo img, footer.site-footer .social-row a, footer.site-footer .fc-ico, footer.site-footer h4{
+  transition:transform .28s cubic-bezier(.2,.8,.2,1), color .25s ease, text-shadow .25s ease, background .25s ease, box-shadow .25s ease, filter .25s ease; }
+footer.site-footer ul li a{ display:inline-block; padding-left:0 !important; }
+footer.site-footer ul li a:hover{ transform:translateX(8px); color:#FFF6B0 !important; text-shadow:0 0 14px rgba(255,246,176,.65); padding-left:0 !important; }
+footer.site-footer .footer-contact li{ cursor:default; }
+footer.site-footer .footer-contact li:hover{ transform:translateX(6px); }
+footer.site-footer .footer-contact li:hover a, footer.site-footer .footer-contact li:hover > span:not(.fc-ico){ color:#FFF6B0 !important; text-shadow:0 0 14px rgba(255,246,176,.6); }
+footer.site-footer .footer-contact li:hover .fc-ico{ background:#fff !important; color:#0F7A4A !important; transform:scale(1.1) rotate(-8deg) !important; box-shadow:0 6px 16px rgba(0,0,0,.18) !important; }
+footer.site-footer .social-row a:hover{ transform:translateY(-5px) scale(1.12); box-shadow:0 10px 20px rgba(0,0,0,.25); filter:brightness(1.08); }
+footer.site-footer .footer-logo:hover img{ transform:scale(1.05); filter:drop-shadow(0 6px 14px rgba(255,255,255,.35)); }
+footer.site-footer h4:hover{ color:#FFF6B0 !important; text-shadow:0 0 14px rgba(255,246,176,.55); }
+footer.site-footer .footer-bottom a:hover{ color:#FFF6B0 !important; transform:translateY(-2px); text-shadow:0 0 12px rgba(255,246,176,.55); }
+footer.site-footer .footer-bottom a{ display:inline-block; }
+@media (prefers-reduced-motion:reduce){ footer.site-footer *{ transition:none !important; } }
+@media (min-width:1251px){ footer.site-footer .footer-bottom{ padding-left:calc(clamp(20px,3.2vw,56px) + 16px) !important; } }
