@@ -1155,3 +1155,5 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 @media (max-width:900px){ .pf-2col{ grid-template-columns:1fr; } .pf-2col .pf-row{ border-right:0; } }
 .pf-nut{ align-items:start; }
 .pf-rel{ padding-bottom:48px; }
+.pf-2col .pf-row{ grid-template-columns:210px 1fr; }
+@media (max-width:900px){ .pf-2col .pf-row{ grid-template-columns:150px 1fr; } }
