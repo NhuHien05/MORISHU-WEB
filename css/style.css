@@ -1475,3 +1475,23 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-steps .pg-step{ flex:0 0 calc((100% - 66px)/4); }
 @media (max-width:1100px){ .pg-steps .pg-step{ flex-basis:calc((100% - 22px)/2); } }
 @media (max-width:700px){ .pg-steps .pg-step{ flex-basis:100%; } }
+
+/* v22: richer inner pages */
+.pg-statwrap{ padding:0 0 10px; }
+.pg-stats{ display:grid; grid-template-columns:repeat(4,1fr); background:linear-gradient(135deg,#0F7A4A,#2F8A0C); border-radius:28px; padding:30px 16px; margin-top:-8px; box-shadow:0 22px 44px -26px rgba(15,122,74,.6); }
+.pg-stats div{ text-align:center; color:#fff; padding:6px 10px; }
+.pg-stats b{ display:block; font-family:"Montserrat",sans-serif; font-weight:800; font-size:clamp(1.8rem,3.4vw,2.6rem); line-height:1.1; color:#FFF6B0; }
+.pg-stats span{ font-size:.92rem; opacity:.95; }
+.pg-steps4 .pg-step{ flex-basis:calc((100% - 66px)/4); }
+.pg-steps3 .pg-step{ flex-basis:calc((100% - 44px)/3); }
+.pg-flav{ display:grid; grid-template-columns:repeat(7,1fr); gap:14px; }
+.pg-flav img{ width:100%; aspect-ratio:3/4; object-fit:contain; background:#fff; border:1px solid #DCEFE0; border-radius:20px; padding:10px; transition:transform .3s, border-color .3s, box-shadow .3s; }
+.pg-flav img:hover{ transform:translateY(-6px); border-color:#96D60A; box-shadow:0 16px 28px -18px rgba(15,122,74,.5); }
+.pg-checks{ list-style:none; padding:0; margin:6px 0 18px; display:grid; gap:11px; }
+.pg-checks li{ position:relative; padding-left:34px; color:#374151; line-height:1.55; }
+.pg-checks li::before{ content:""; position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%; background:linear-gradient(135deg,#0F7A4A,#7FC825); }
+.pg-checks li::after{ content:""; position:absolute; left:6px; top:8px; width:9px; height:4px; border-left:2px solid #fff; border-bottom:2px solid #fff; transform:rotate(-45deg); }
+@media (max-width:1100px){ .pg-flav{ grid-template-columns:repeat(4,1fr); } .pg-steps4 .pg-step,.pg-steps3 .pg-step{ flex-basis:calc((100% - 22px)/2); } .pg-stats{ grid-template-columns:repeat(2,1fr); gap:14px; } }
+@media (max-width:700px){ .pg-flav{ grid-template-columns:repeat(3,1fr); gap:8px; } .pg-steps4 .pg-step,.pg-steps3 .pg-step{ flex-basis:100%; } }
+.pg-statwrap{ padding:34px 0 0; } .pg-stats{ margin-top:0; }
+.pg-flav + p{ display:flex; justify-content:center; }
