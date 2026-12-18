@@ -1279,3 +1279,5 @@ footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ 
   footer.site-footer{ background-size:100% auto !important; background-position:center bottom !important; padding-bottom:32vw; }
   footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ font-size:.9rem; }
 }
+footer.site-footer .footer-inner{ padding-top:3.6% !important; }
+@media (max-width:900px){ footer.site-footer .footer-inner{ padding-top:44px !important; } }
