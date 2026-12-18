@@ -1161,7 +1161,7 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 /* Related products: multi-row auto-scrolling marquee */
 .pf-marquee{ display:flex; flex-direction:column; gap:18px; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); padding:6px 0; }
 .pf-mq{ overflow:hidden; }
-.pf-mq-track{ display:flex; gap:18px; width:max-content; animation:pfMqL 38s linear infinite; }
+.pf-mq-track{ display:flex; gap:18px; width:max-content; animation:pfMqL 60s linear infinite; }
 .pf-mq.to-right .pf-mq-track{ animation-name:pfMqR; animation-duration:44s; }
 .pf-marquee:hover .pf-mq-track{ animation-play-state:paused; }
 @keyframes pfMqL{ from{ transform:translateX(0); } to{ transform:translateX(calc(-50% - 9px)); } }

@@ -121,8 +121,7 @@
   others=others.slice(others.indexOf(keys[(i+1)%keys.length])).concat(others.slice(0,others.indexOf(keys[(i+1)%keys.length])));
   function card(kk){return '<a class="pf-mq-card" href="product.html?flavor='+kk+'"><span class="pf-mq-img"><img src="images/products/'+kk+'.webp" alt="MORISHU '+F[kk][0]+' fruit juice" width="530" height="1279" loading="lazy"></span><span class="pf-mq-name" data-en="'+F[kk][0]+'" data-vi="'+F[kk][1]+'">'+F[kk][0]+'</span></a>';}
   function row(list,cls){var h=list.map(card).join('');return '<div class="pf-mq '+cls+'"><div class="pf-mq-track">'+h+h+'</div></div>';}
-  var a=others.filter(function(_,n){return n%2===0;}),b=others.filter(function(_,n){return n%2===1;});
-  document.getElementById('pfRel').innerHTML=row(a,'to-left')+row(b,'to-right');
+  document.getElementById('pfRel').innerHTML=row(others,'to-left');
 })();
 </script>
 </body>
