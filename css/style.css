@@ -1229,3 +1229,10 @@ footer.site-footer .footer-inner > div:first-child{ border-left:0; }
 footer.site-footer .footer-inner{ grid-template-columns:1.3fr .8fr .85fr 1.5fr !important; }
 footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ font-size:.92rem; white-space:nowrap; }
 @media (max-width:900px){ .ft-juice{ opacity:.45; width:60% !important; } footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ white-space:normal; } }
+/* footer v4 */
+footer.site-footer .footer-inner{ grid-template-columns:1.7fr 1fr 1.15fr 3fr !important; }
+.ft-juice{ width:clamp(280px,27vw,440px) !important; bottom:44px !important; }
+.footer-brand p{ max-width:290px; }
+footer.site-footer .footer-inner{ grid-template-columns:1.45fr 1.1fr 1.35fr 2.6fr !important; }
+footer.site-footer ul li a{ white-space:nowrap; }
+@media (max-width:900px){ footer.site-footer ul li a{ white-space:normal; } }
