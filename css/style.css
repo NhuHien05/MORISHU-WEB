@@ -1368,3 +1368,4 @@ footer.site-footer .footer-bottom a{ display:inline-block; }
   .cta-banner.cta-b2b::before{ display:none !important; }
 }
 .cta-banner.cta-b2b h2{ background:linear-gradient(90deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 100%) !important; -webkit-background-clip:text !important; background-clip:text !important; -webkit-text-fill-color:transparent !important; color:transparent !important; width:fit-content; }
+footer.site-footer{ background-color:#0F7A4A !important; }
