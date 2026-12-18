@@ -1281,3 +1281,16 @@ footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ 
 }
 footer.site-footer .footer-inner{ padding-top:3.6% !important; }
 @media (max-width:900px){ footer.site-footer .footer-inner{ padding-top:44px !important; } }
+/* v9: keep text clear of the fruit */
+@media (min-width:901px){
+  footer.site-footer .footer-inner{ grid-template-columns:21fr 13fr 15fr 51fr !important; }
+  footer.site-footer .footer-inner > div{ padding:0 clamp(14px,1.6vw,26px) !important; }
+  footer.site-footer .footer-inner > div:first-child{ padding-left:0 !important; }
+  footer.site-footer .footer-contact{ max-width:19vw; }
+  footer.site-footer .footer-contact li, footer.site-footer .footer-contact li a{ font-size:clamp(.74rem,.92vw,.92rem); }
+  footer.site-footer .footer-contact li{ gap:10px; }
+  footer.site-footer .fc-ico{ width:32px !important; height:32px !important; flex:0 0 32px !important; }
+  footer.site-footer ul li a{ font-size:clamp(.8rem,.98vw,.95rem); white-space:nowrap; }
+  footer.site-footer h4{ font-size:clamp(.95rem,1.1vw,1.15rem) !important; }
+  .footer-brand p{ font-size:clamp(.8rem,.95vw,.92rem); max-width:19vw; }
+}
