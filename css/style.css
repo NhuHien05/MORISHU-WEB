@@ -1361,3 +1361,9 @@ footer.site-footer .footer-bottom a{ display:inline-block; }
 .cta-banner.cta-b2b{ background-size:auto 100% !important; background-position:right bottom !important; background-color:#F4FAF4 !important; }
 .cta-banner.cta-b2b{ background-image:url("../images/cta/b2b-bg-wide.webp") !important; background-size:cover !important; background-position:right bottom !important; }
 .cta-banner.cta-b2b{ background-size:auto 128% !important; background-position:right bottom !important; }
+/* v16: oranges on the left, text on the right */
+@media (min-width:901px){
+  .cta-banner.cta-b2b{ background-size:auto 128% !important; background-position:left bottom !important; align-items:flex-start;
+    padding-left:max(36vw,460px) !important; padding-right:clamp(28px,5vw,72px) !important; }
+  .cta-banner.cta-b2b::before{ display:none !important; }
+}
