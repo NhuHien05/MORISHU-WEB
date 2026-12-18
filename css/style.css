@@ -1450,3 +1450,28 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-cert{ padding:0 !important; gap:0 !important; overflow:hidden; }
 .pg-cert img{ width:100%; height:130px !important; object-fit:contain; padding:26px 22px 14px; margin:0 !important; box-sizing:border-box; }
 .pg-cert span{ display:block; width:100%; padding:14px 10px; background:#F1FAF3; border-top:1px solid #DCEFE0; color:#0F7A4A !important; font-weight:600; font-size:.9rem !important; letter-spacing:.02em; }
+
+/* v21: Services = OEM page structure (best solution, process, FAQ) */
+.pg-5{ grid-template-columns:repeat(5,1fr); gap:16px; }
+.pg-5 .pg-card{ padding:26px 20px; } .pg-5 .pg-card h3{ font-size:1.02rem; } .pg-5 .pg-card p{ font-size:.9rem; }
+.pg-hero-btn{ align-self:flex-start; margin-top:10px; }
+.pg-steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+.pg-step{ background:#fff; border:1px solid #DCEFE0; border-radius:24px; padding:26px 24px; transition:transform .3s, box-shadow .3s, border-color .3s; }
+.pg-step:hover{ transform:translateY(-6px); border-color:#96D60A; box-shadow:0 22px 38px -22px rgba(15,122,74,.5); }
+.pg-step b{ display:block; font-family:"Montserrat",sans-serif; font-weight:800; font-size:2.2rem; line-height:1; margin-bottom:10px; background:linear-gradient(90deg,#0A7A24,#2F8A0C 55%,#96D60A); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+.pg-step h3{ font-family:"Montserrat",sans-serif; font-weight:700; font-size:1.08rem; color:#0F7A4A; margin:0 0 6px; }
+.pg-step p{ margin:0; color:#4B5563; font-size:.95rem; line-height:1.6; }
+.pg-faqwrap{ max-width:860px; }
+.pg-faq{ background:#fff; border:1px solid #DCEFE0; border-radius:18px; margin-bottom:12px; padding:0 22px; transition:border-color .25s, box-shadow .25s; }
+.pg-faq[open]{ border-color:#96D60A; box-shadow:0 14px 28px -22px rgba(15,122,74,.5); }
+.pg-faq summary{ cursor:pointer; list-style:none; padding:18px 30px 18px 0; font-family:"Montserrat",sans-serif; font-weight:700; color:#0F7A4A; position:relative; }
+.pg-faq summary::-webkit-details-marker{ display:none; }
+.pg-faq summary::after{ content:"+"; position:absolute; right:0; top:50%; transform:translateY(-50%); font-size:1.5rem; color:#35A168; transition:transform .25s; }
+.pg-faq[open] summary::after{ content:"\2212"; }
+.pg-faq p{ margin:0 0 18px; color:#4B5563; line-height:1.7; }
+@media (max-width:1100px){ .pg-5{ grid-template-columns:repeat(3,1fr); } .pg-steps{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:700px){ .pg-5,.pg-steps{ grid-template-columns:1fr; } }
+.pg-steps{ display:flex; flex-wrap:wrap; justify-content:center; }
+.pg-steps .pg-step{ flex:0 0 calc((100% - 66px)/4); }
+@media (max-width:1100px){ .pg-steps .pg-step{ flex-basis:calc((100% - 22px)/2); } }
+@media (max-width:700px){ .pg-steps .pg-step{ flex-basis:100%; } }
