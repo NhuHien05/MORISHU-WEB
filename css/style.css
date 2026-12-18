@@ -1248,3 +1248,19 @@ footer.site-footer ul li a{ white-space:nowrap; }
 .ft-leaf{ -webkit-mask-image:none !important; mask-image:none !important; width:clamp(110px,12vw,190px); }
 .ft-leafr{ width:clamp(90px,11vw,170px); }
 .ft-leaf{ width:clamp(80px,8vw,130px) !important; }
+/* v7: footer + B2B CTA use supplied background photos */
+footer.site-footer{ background:#0cb088 url("../images/footer/footer-bg.webp") center bottom/cover no-repeat !important; }
+footer.site-footer::before, footer.site-footer::after{ display:none !important; }
+.ft-leaf,.ft-leafr,.ft-juice{ display:none !important; }
+.cta-banner.cta-b2b{ position:relative; overflow:hidden; min-height:clamp(240px,22vw,340px); display:flex; align-items:center; justify-content:flex-start; flex-direction:column; align-items:flex-start; gap:22px; padding:clamp(28px,4vw,56px) clamp(28px,5vw,72px);
+  background:#F1FAF1 url("../images/cta/b2b-bg.webp") right center/cover no-repeat !important; border:1px solid #DCEFE0; }
+.cta-banner.cta-b2b::before{ content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(250,253,248,.96) 0%,rgba(250,253,248,.85) 40%,rgba(250,253,248,0) 66%); z-index:0; }
+.cta-banner.cta-b2b > *{ position:relative; z-index:1; }
+.cta-banner.cta-b2b h2{ color:#0F7A4A !important; -webkit-text-fill-color:#0F7A4A !important; background:none !important; font-size:clamp(1.9rem,3.4vw,3rem); }
+.cta-banner.cta-b2b p{ color:#374151 !important; font-size:clamp(1rem,1.3vw,1.2rem); max-width:34em; }
+.cta-banner.cta-b2b .btn.cta-white{ background:#0F7A4A !important; color:#fff !important; border:2px solid #0F7A4A !important; }
+@media (max-width:700px){ .cta-banner.cta-b2b::before{ background:rgba(250,253,248,.82); } }
+footer.site-footer{ background-position:calc(100% + 30px) bottom !important; background-size:cover !important; }
+footer.site-footer{ background-position:100% bottom !important; }
+footer.site-footer .footer-inner{ grid-template-columns:1.3fr 1.05fr 1.3fr 2.6fr !important; }
+footer.site-footer{ background-image:url("../images/footer/leaf-left.webp"),url("../images/footer/footer-bg.webp") !important; background-repeat:no-repeat,no-repeat !important; background-position:0 0,calc(100% + 45px) bottom !important; background-size:clamp(80px,8vw,130px) auto,cover !important; }
