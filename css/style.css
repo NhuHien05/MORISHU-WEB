@@ -1434,3 +1434,13 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pl-hero.pg-hero-img p{ max-width:560px; }
 @media (max-width:900px){ .pl-hero.pg-hero-img{ background-size:cover; background-position:right center; min-height:0; }
   .pl-hero.pg-hero-img::before{ content:""; position:absolute; inset:0; background:rgba(255,255,255,.72); } .pl-hero.pg-hero-img{ position:relative; } .pl-hero.pg-hero-img .container{ position:relative; } }
+
+/* v19: no leaf / circle icons on inner pages: plain eyebrow text and numbered cards */
+.pg-head .story-eyebrow svg, .pg-text .story-eyebrow svg, .pl-hero.pg-hero-img .story-eyebrow svg{ display:none !important; }
+.pg-cards{ counter-reset:pgc; }
+.pg-cards .pg-card .pg-ic{ counter-increment:pgc; width:auto; height:auto; background:none; box-shadow:none; border-radius:0; display:block; margin:0 0 10px; }
+.pg-cards .pg-card .pg-ic svg{ display:none; }
+.pg-cards .pg-card .pg-ic::before{ content:"0" counter(pgc); font-family:"Montserrat",sans-serif; font-weight:800; font-size:2.4rem; line-height:1;
+  background:linear-gradient(90deg,#0A7A24,#2F8A0C 55%,#96D60A); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; }
+.pg-card:hover .pg-ic{ transform:none; }
+.pg-num .pg-card::after{ display:none !important; }
