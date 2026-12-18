@@ -1174,3 +1174,9 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pf-mq-name{ font-family:"Montserrat",sans-serif; font-weight:700; font-size:.88rem; letter-spacing:.05em; text-transform:uppercase; color:#0B5E3C; }
 @media (max-width:700px){ .pf-mq-card{ width:150px; } .pf-mq-img{ height:160px; } }
 @media (prefers-reduced-motion:reduce){ .pf-mq-track{ animation:none; } .pf-marquee{ overflow-x:auto; } }
+.pf-facts{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:4px 0 18px; }
+.pf-fact{ display:flex; align-items:center; gap:12px; padding:12px 16px; background:linear-gradient(180deg,#F8FCF6,#EEF8EF); border:1px solid #DCEFE0; border-radius:16px; }
+.pf-fact small{ display:block; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:#6B7F72; font-weight:600; }
+.pf-fact b{ font-family:"Montserrat",sans-serif; font-weight:700; font-size:.98rem; color:#0B5E3C; }
+.pd-info .pd-points{ margin-bottom:22px; }
+@media (max-width:520px){ .pf-facts{ grid-template-columns:1fr; } }
