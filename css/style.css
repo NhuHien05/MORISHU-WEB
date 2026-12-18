@@ -1427,3 +1427,10 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-form .btn.btn-primary:hover{ transform:translateY(-3px); box-shadow:0 10px 20px rgba(15,122,74,.25); }
 @media (max-width:1000px){ .pg-4{ grid-template-columns:repeat(2,1fr); } .pg-certs{ grid-template-columns:repeat(3,1fr); } .pg-contact,.pg-split{ grid-template-columns:1fr; } }
 @media (max-width:700px){ .pg-3,.pg-2,.pg-4{ grid-template-columns:1fr; } .pg-certs{ grid-template-columns:repeat(2,1fr); } }
+
+/* v18: hero background photo on inner pages (oranges on the right, text on the left) */
+.pl-hero.pg-hero-img{ background:#F1FAF3 url(../images/cta/hero-bg.webp) no-repeat right bottom / auto 135%; min-height:360px; padding:44px 0 40px; display:flex; align-items:center; border-bottom:0; }
+.pl-hero.pg-hero-img .container{ width:100%; }
+.pl-hero.pg-hero-img p{ max-width:560px; }
+@media (max-width:900px){ .pl-hero.pg-hero-img{ background-size:cover; background-position:right center; min-height:0; }
+  .pl-hero.pg-hero-img::before{ content:""; position:absolute; inset:0; background:rgba(255,255,255,.72); } .pl-hero.pg-hero-img{ position:relative; } .pl-hero.pg-hero-img .container{ position:relative; } }
