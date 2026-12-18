@@ -1565,3 +1565,17 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-cc p{ margin:0; color:#4B5563; font-size:.95rem; line-height:1.6; }
 @media (max-width:1000px){ .pg-cc{ flex-basis:calc((100% - 22px)/2); } } @media (max-width:640px){ .pg-cc{ flex-basis:100%; } }
 .pg-cc{ display:flex; flex-direction:column; } .pg-cc .cbody{ flex:1; min-height:0; }
+
+/* v26: services banner with 500ml cans on brand green */
+.pg-band2{ margin:20px 0; background:linear-gradient(100deg,#0A6B3F 0%,#0F7A4A 40%,#2F8A0C 100%); overflow:hidden; }
+.pg-band2-in{ display:grid; grid-template-columns:1fr 1.1fr; gap:20px; align-items:center; min-height:330px; }
+.pg-band2 .t{ padding:40px 0; color:#fff; }
+.pg-band2 h2{ font-family:"Montserrat",sans-serif; font-weight:800; font-size:clamp(1.8rem,3.2vw,2.6rem); margin:0 0 12px; background:none !important; -webkit-text-fill-color:#fff !important; color:#fff !important; width:auto !important; }
+.pg-band2 p{ color:#EAF7EC; line-height:1.7; margin:0 0 22px; max-width:520px; }
+.pg-band2 .btn{ background:#FFF6B0 !important; color:#0F5A34 !important; border:0 !important; border-radius:999px; padding:14px 30px; font-weight:700; display:inline-block; transition:transform .25s, box-shadow .25s; }
+.pg-band2 .btn:hover{ transform:translateY(-3px); box-shadow:0 10px 20px rgba(0,0,0,.2); }
+.pg-band2 .cans{ display:flex; justify-content:center; align-items:flex-end; height:330px; padding-top:30px; }
+.pg-band2 .cans img{ height:96%; width:auto; margin:0 -14px; filter:drop-shadow(0 18px 18px rgba(0,0,0,.28)); transition:transform .35s; transform:translateY(calc(var(--i) * 0px)) rotate(calc((var(--i) - 2) * 3deg)); transform-origin:bottom center; }
+.pg-band2 .cans img:nth-child(3){ height:100%; z-index:2; }
+.pg-band2 .cans img:hover{ transform:translateY(-12px) rotate(0deg); z-index:3; }
+@media (max-width:900px){ .pg-band2-in{ grid-template-columns:1fr; } .pg-band2 .cans{ height:260px; } .pg-band2 .t{ padding-bottom:0; } }
