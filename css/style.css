@@ -1141,3 +1141,4 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pf-relgrid .pl-card{ text-decoration:none; }
 .pf-relgrid .pl-img{ height:240px; }
 @media (max-width:900px){ .pf-nut{ grid-template-columns:1fr; } .pf-relgrid{ grid-template-columns:repeat(2,1fr); gap:14px; } .pf-row,.pf-wide .pf-row{ grid-template-columns:130px 1fr; } }
+.pd-grid{ align-items:center; }

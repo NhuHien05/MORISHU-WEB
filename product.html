@@ -48,10 +48,9 @@
         <div class="eyebrow story-eyebrow"><svg width="30" height="24" viewBox="0 0 38 30" aria-hidden="true"><path d="M19 29C19 18 12 9 1 9c0 11 7 19 18 20z" fill="#2E8B57"/><path d="M19 29C19 18 26 6 37 6c0 12-7 22-18 23z" fill="#8CCB04"/></svg><span data-en="MORISHU FRUIT JUICE" data-vi="MORISHU FRUIT JUICE">MORISHU FRUIT JUICE</span></div>
         <h1 class="pd-title" id="pfTitle"></h1>
         <p class="pd-desc" id="pfIntro"></p>
-        <dl class="pf-list"><div class="pf-row"><dt data-en="Brand" data-vi="Thương hiệu">Brand</dt><dd><span data-en="MORISHU — OEM / ODM / Private Label" data-vi="MORISHU — OEM / ODM / Nhãn riêng">MORISHU — OEM / ODM / Private Label</span></dd></div><div class="pf-row"><dt data-en="Volume" data-vi="Dung tích">Volume</dt><dd><span data-en="500ml" data-vi="500ml">500ml</span></dd></div><div class="pf-row"><dt data-en="Packaging" data-vi="Bao bì">Packaging</dt><dd><span data-en="Aluminum can" data-vi="Lon nhôm">Aluminum can</span></dd></div><div class="pf-row"><dt data-en="Shelf Life" data-vi="Hạn sử dụng">Shelf Life</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div><div class="pf-row"><dt data-en="Sample" data-vi="Mẫu thử">Sample</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div><div class="pf-row"><dt data-en="Service" data-vi="Dịch vụ">Service</dt><dd><span data-en="Custom formulations &amp; packaging" data-vi="Phát triển công thức &amp; bao bì theo yêu cầu">Custom formulations &amp; packaging</span></dd></div><div class="pf-row"><dt data-en="Delivery time" data-vi="Thời gian giao hàng">Delivery time</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div><div class="pf-row"><dt data-en="MOQ" data-vi="Số lượng tối thiểu">MOQ</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div><div class="pf-row"><dt data-en="Capacity" data-vi="Công suất">Capacity</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div><div class="pf-row"><dt data-en="Certification" data-vi="Chứng nhận">Certification</dt><dd><span class="pf-tbd" data-en="Updating" data-vi="Đang cập nhật">Updating</span></dd></div></dl>
+        
         <div class="pd-cta"><a href="contact.html" class="btn btn-primary" data-en="Request B2B Quote →" data-vi="Yêu cầu báo giá B2B →">Request B2B Quote →</a><a href="contact.html" class="btn btn-outline" data-en="Request Catalog" data-vi="Yêu cầu catalog">Request Catalog</a></div>
-        <div class="pd-share"><span data-en="Share" data-vi="Chia sẻ">Share</span><button type="button" id="pdCopy" data-en="Copy link" data-vi="Sao chép liên kết">Copy link</button></div>
-      </div>
+        </div>
     </div>
   </div>
 </section>
@@ -121,8 +120,6 @@
   var i=keys.indexOf(k),rel='';
   for(var n=1;n<=4;n++){var kk=keys[(i+n)%keys.length];rel+='<a class="pl-card" href="product.html?flavor='+kk+'"><span class="pl-img"><img src="images/products/'+kk+'.webp" alt="MORISHU '+F[kk][0]+' fruit juice" width="530" height="1279" loading="lazy"></span><span class="pl-body"><h3 data-en="'+F[kk][0]+'" data-vi="'+F[kk][1]+'"><span>'+F[kk][0]+'</span></h3></span></a>';}
   document.getElementById('pfRel').innerHTML=rel;
-  var cp=document.getElementById('pdCopy');
-  cp.addEventListener('click',function(){var done=function(){var o=cp.innerHTML;cp.innerHTML=lang()==='vi'?'Đã sao chép ✓':'Copied ✓';setTimeout(function(){cp.innerHTML=o;},1600);};if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(done);else done();});
 })();
 </script>
 </body>
