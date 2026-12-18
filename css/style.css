@@ -1294,3 +1294,24 @@ footer.site-footer .footer-inner{ padding-top:3.6% !important; }
   footer.site-footer h4{ font-size:clamp(.95rem,1.1vw,1.15rem) !important; }
   .footer-brand p{ font-size:clamp(.8rem,.95vw,.92rem); max-width:19vw; }
 }
+/* v10: more compact footer */
+@media (min-width:901px){
+  footer.site-footer{ aspect-ratio:2170/580 !important; background-size:100% auto !important; background-position:center bottom !important; }
+  footer.site-footer .footer-inner{ padding-top:4.2% !important; }
+  footer.site-footer .footer-logo img{ width:clamp(130px,11.5vw,175px) !important; }
+  footer.site-footer .footer-bottom{ padding-top:1.4% !important; padding-bottom:2.2% !important; }
+  footer.site-footer ul li{ margin-bottom:7px !important; }
+  footer.site-footer .footer-contact li{ margin-bottom:8px !important; }
+  footer.site-footer .social-row a{ width:36px !important; height:36px !important; }
+}
+/* v11: compact footer — same photo, empty middle stretched so fruit stays small */
+@media (min-width:901px){
+  footer.site-footer{ aspect-ratio:2600/602 !important; background-size:100% 100% !important; background-position:center !important; }
+  footer.site-footer .footer-inner{ grid-template-columns:19fr 11fr 13fr 57fr !important; padding-top:5% !important; }
+  footer.site-footer .footer-contact{ max-width:none; }
+}
+@media (min-width:901px) and (max-width:1250px){
+  footer.site-footer{ aspect-ratio:auto !important; min-height:330px; background-size:cover !important; background-position:right bottom !important; }
+  footer.site-footer .footer-inner{ padding-top:36px !important; }
+  footer.site-footer .footer-bottom{ padding-top:12px !important; padding-bottom:16px !important; }
+}
