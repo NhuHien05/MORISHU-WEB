@@ -1358,3 +1358,5 @@ footer.site-footer .footer-bottom a{ display:inline-block; }
 .cta-banner.cta-b2b{ border-radius:0 !important; border:0 !important; margin:0 !important; width:100%; max-width:none !important;
   padding-left:max(clamp(28px,5vw,72px),calc((100% - var(--maxw,1320px))/2 + 28px)) !important; padding-right:clamp(28px,5vw,72px) !important; }
 @media (min-width:1251px){ .cta-banner.cta-b2b{ padding-left:calc(max(0px,(100% - 1320px)/2) + clamp(20px,3.2vw,56px) + 3.4vw) !important; } }
+.cta-banner.cta-b2b{ background-size:auto 100% !important; background-position:right bottom !important; background-color:#F4FAF4 !important; }
+.cta-banner.cta-b2b{ background-image:url("../images/cta/b2b-bg-wide.webp") !important; background-size:cover !important; background-position:right bottom !important; }
