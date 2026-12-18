@@ -1579,3 +1579,4 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-band2 .cans img:nth-child(3){ height:100%; z-index:2; }
 .pg-band2 .cans img:hover{ transform:translateY(-12px) rotate(0deg); z-index:3; }
 @media (max-width:900px){ .pg-band2-in{ grid-template-columns:1fr; } .pg-band2 .cans{ height:260px; } .pg-band2 .t{ padding-bottom:0; } }
+.cv-list li img{ margin-bottom:0 !important; }
