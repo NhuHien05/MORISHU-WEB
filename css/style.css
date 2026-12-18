@@ -1180,3 +1180,7 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pf-fact b{ font-family:"Montserrat",sans-serif; font-weight:700; font-size:.98rem; color:#0B5E3C; }
 .pd-info .pd-points{ margin-bottom:22px; }
 @media (max-width:520px){ .pf-facts{ grid-template-columns:1fr; } }
+.pf-badges{ display:inline-flex; gap:10px; vertical-align:middle; margin-right:14px; }
+.pf-badges img{ height:40px; width:auto; object-fit:contain; }
+.pf-full dd{ display:flex; align-items:center; flex-wrap:wrap; gap:6px 0; }
+.pf-row.pf-full{ align-items:center; }
