@@ -1157,3 +1157,20 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pf-rel{ padding-bottom:48px; }
 .pf-2col .pf-row{ grid-template-columns:210px 1fr; }
 @media (max-width:900px){ .pf-2col .pf-row{ grid-template-columns:150px 1fr; } }
+
+/* Related products: multi-row auto-scrolling marquee */
+.pf-marquee{ display:flex; flex-direction:column; gap:18px; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); padding:6px 0; }
+.pf-mq{ overflow:hidden; }
+.pf-mq-track{ display:flex; gap:18px; width:max-content; animation:pfMqL 38s linear infinite; }
+.pf-mq.to-right .pf-mq-track{ animation-name:pfMqR; animation-duration:44s; }
+.pf-marquee:hover .pf-mq-track{ animation-play-state:paused; }
+@keyframes pfMqL{ from{ transform:translateX(0); } to{ transform:translateX(calc(-50% - 9px)); } }
+@keyframes pfMqR{ from{ transform:translateX(calc(-50% - 9px)); } to{ transform:translateX(0); } }
+.pf-mq-card{ flex:0 0 auto; width:190px; display:flex; flex-direction:column; align-items:center; gap:10px; padding:14px 12px 16px; background:#fff; border:1px solid #DCEFE0; border-radius:22px; text-decoration:none; transition:transform .3s ease, box-shadow .3s ease; }
+.pf-mq-card:hover{ transform:translateY(-6px); box-shadow:0 14px 28px rgba(11,94,60,.16); }
+.pf-mq-img{ width:100%; height:200px; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,#F8FCF6,#E8F6EC); border-radius:16px; }
+.pf-mq-img img{ height:90%; width:auto; transition:transform .35s ease; }
+.pf-mq-card:hover .pf-mq-img img{ transform:scale(1.08); }
+.pf-mq-name{ font-family:"Montserrat",sans-serif; font-weight:700; font-size:.88rem; letter-spacing:.05em; text-transform:uppercase; color:#0B5E3C; }
+@media (max-width:700px){ .pf-mq-card{ width:150px; } .pf-mq-img{ height:160px; } }
+@media (prefers-reduced-motion:reduce){ .pf-mq-track{ animation:none; } .pf-marquee{ overflow-x:auto; } }
