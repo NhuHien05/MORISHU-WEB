@@ -1367,3 +1367,4 @@ footer.site-footer .footer-bottom a{ display:inline-block; }
     padding-left:max(36vw,460px) !important; padding-right:clamp(28px,5vw,72px) !important; }
   .cta-banner.cta-b2b::before{ display:none !important; }
 }
+.cta-banner.cta-b2b h2{ background:linear-gradient(90deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 100%) !important; -webkit-background-clip:text !important; background-clip:text !important; -webkit-text-fill-color:transparent !important; color:transparent !important; width:fit-content; }
