@@ -1236,3 +1236,10 @@ footer.site-footer .footer-inner{ grid-template-columns:1.7fr 1fr 1.15fr 3fr !im
 footer.site-footer .footer-inner{ grid-template-columns:1.45fr 1.1fr 1.35fr 2.6fr !important; }
 footer.site-footer ul li a{ white-space:nowrap; }
 @media (max-width:900px){ footer.site-footer ul li a{ white-space:normal; } }
+/* footer v5: new fruit photo */
+.ft-juice{ width:clamp(300px,28vw,520px) !important; bottom:44px !important; }
+.ft-juice{ top:0 !important; bottom:44px !important; height:calc(100% - 44px) !important; width:auto !important; max-width:34vw; object-fit:contain !important; object-position:right bottom; }
+@media (max-width:900px){ .ft-juice{ max-width:70vw; opacity:.45; } }
+.ft-juice{ top:auto !important; height:auto !important; width:clamp(300px,28vw,520px) !important; max-width:none !important; bottom:44px !important; }
+.ft-leafr{ position:absolute; right:0; top:0; width:clamp(90px,9vw,150px); height:auto; z-index:0; pointer-events:none; }
+@media (max-width:900px){ .ft-juice{ width:70vw !important; opacity:.45; } }
