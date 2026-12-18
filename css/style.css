@@ -1184,3 +1184,16 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pf-badges img{ height:40px; width:auto; object-fit:contain; }
 .pf-full dd{ display:flex; align-items:center; flex-wrap:wrap; gap:6px 0; }
 .pf-row.pf-full{ align-items:center; }
+
+/* Product image boxes: square 1:1 */
+.pd-stage{ height:auto; aspect-ratio:1/1; width:100%; }
+.pd-stage img{ height:86%; }
+.pl-img{ height:auto; aspect-ratio:1/1; padding:14px; }
+.pl-img img{ height:100%; }
+.pf-mq-img{ height:auto; aspect-ratio:1/1; }
+.pf-mq-img img{ height:92%; }
+.pl-img,.pf-mq-img{ position:relative; overflow:hidden; min-height:0; }
+.pl-img img,.pf-mq-img img{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:auto; max-width:none; }
+.pl-img img{ height:calc(100% - 28px); }
+.pf-mq-img img{ height:90%; }
+.pl-card:hover .pl-img img,.pf-mq-card:hover .pf-mq-img img{ transform:translate(-50%,-50%) scale(1.07); }
