@@ -1347,3 +1347,8 @@ footer.site-footer .footer-bottom a:hover{ color:#FFF6B0 !important; transform:t
 footer.site-footer .footer-bottom a{ display:inline-block; }
 @media (prefers-reduced-motion:reduce){ footer.site-footer *{ transition:none !important; } }
 @media (min-width:1251px){ footer.site-footer .footer-bottom{ padding-left:calc(clamp(20px,3.2vw,56px) + 16px) !important; } }
+/* v14: shift text further right */
+@media (min-width:1251px){
+  footer.site-footer .footer-inner{ padding-left:calc(clamp(20px,3.2vw,56px) + 3.4vw) !important; padding-right:calc(24% - 10px - 3.4vw) !important; }
+  footer.site-footer .footer-bottom{ padding-left:calc(clamp(20px,3.2vw,56px) + 16px + 3.4vw) !important; }
+}
