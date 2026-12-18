@@ -1108,3 +1108,10 @@ button.pd-chip.active,button.pd-chip.active:hover{ background:linear-gradient(90
 .pl-body{ padding:18px 16px 22px; }
 .pl-body h3{ transition:color .25s ease; }
 .pl-card:hover .pl-body h3 a{ color:#2E8B57; }
+.pl-layout{ display:block; }
+.pl-bar{ text-align:center; }
+.pl-grid{ display:flex; flex-wrap:wrap; justify-content:center; gap:22px; }
+.pl-card{ flex:0 0 calc((100% - 4*22px)/5); }
+@media (max-width:1200px){ .pl-card{ flex-basis:calc((100% - 2*22px)/3); } }
+@media (max-width:900px){ .pl-card{ flex-basis:calc((100% - 14px)/2); } .pl-grid{ gap:14px; } }
+.pl-section{ padding-top:46px; }
