@@ -1243,3 +1243,8 @@ footer.site-footer ul li a{ white-space:nowrap; }
 .ft-juice{ top:auto !important; height:auto !important; width:clamp(300px,28vw,520px) !important; max-width:none !important; bottom:44px !important; }
 .ft-leafr{ position:absolute; right:0; top:0; width:clamp(90px,9vw,150px); height:auto; z-index:0; pointer-events:none; }
 @media (max-width:900px){ .ft-juice{ width:70vw !important; opacity:.45; } }
+/* footer v6: true cut-out fruit (no background box) */
+.ft-juice{ -webkit-mask-image:none !important; mask-image:none !important; top:auto !important; height:auto !important; max-width:none !important; width:clamp(300px,30vw,520px) !important; right:1vw !important; bottom:44px !important; }
+.ft-leaf{ -webkit-mask-image:none !important; mask-image:none !important; width:clamp(110px,12vw,190px); }
+.ft-leafr{ width:clamp(90px,11vw,170px); }
+.ft-leaf{ width:clamp(80px,8vw,130px) !important; }
