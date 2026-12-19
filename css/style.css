@@ -1609,3 +1609,9 @@ p,li{ text-wrap:pretty; }
 .pg-mv{ margin-top:24px; }
 .pg-mvcard{ background:#fff; border:1px solid #DCEFE0; border-radius:24px; padding:30px 32px; box-shadow:0 14px 30px -24px rgba(15,122,74,.45); }
 .pg-mvcard h3{ font-family:"Montserrat",sans-serif; font-weight:800; font-size:1.25rem; color:#0F7A4A; margin:0 0 16px; }
+
+/* v30: photo matches text column height */
+.pg-fill{ align-items:stretch; }
+.pg-fill .pg-photo{ height:100%; }
+.pg-fill .pg-photo img{ height:100%; aspect-ratio:auto; min-height:320px; }
+@media (max-width:1000px){ .pg-fill .pg-photo{ height:auto; } .pg-fill .pg-photo img{ height:auto; aspect-ratio:4/3; } }
