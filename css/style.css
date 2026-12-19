@@ -1657,3 +1657,7 @@ p,li{ text-wrap:pretty; }
 .pg-panel{ aspect-ratio:1/1; min-height:0; }
 .pg-info .pg-infoimg{ flex:none; height:auto; aspect-ratio:1/1; min-height:0; }
 @media (max-width:1000px){ .pg-info .pg-infoimg{ height:auto; aspect-ratio:1/1; } }
+
+/* v38: footer column headings in lime */
+footer.site-footer h4{ color:#C6F062 !important; }
+footer.site-footer h4:hover{ color:#FFF6B0 !important; }
