@@ -1677,3 +1677,8 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-form .btn.btn-primary{ padding:12px 30px !important; }
 .pg-form label{ margin-bottom:4px; }
 .pg-infoimg img{ object-position:center 35%; }
+
+/* v41: square contact photo inside the card */
+.pg-info .pg-infoimg{ flex:none !important; width:320px; height:320px !important; aspect-ratio:1/1 !important; min-height:0 !important; margin:0 auto 24px !important; border-radius:24px !important; box-shadow:0 14px 28px -16px rgba(0,0,0,.45); }
+.pg-info .pg-infoimg img{ object-position:center 30%; }
+@media (max-width:1000px){ .pg-info .pg-infoimg{ width:min(260px,100%); height:auto !important; } }
