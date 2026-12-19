@@ -1737,3 +1737,5 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 /* v49: gradient titles + icon chips in trust strip */
 .pg-trust-i h3{ background:linear-gradient(90deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; width:fit-content; margin:0 auto 6px; }
 .pg-trust-ic{ background:linear-gradient(135deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 120%); color:#fff; box-shadow:0 8px 18px rgba(15,122,74,.22); }
+/* v50: trust titles, deeper green gradient (no lime) */
+.pg-trust-i h3{ background:linear-gradient(90deg,#075E34 0%,#0F7A4A 50%,#2E9A5F 100%); -webkit-background-clip:text; background-clip:text; }
