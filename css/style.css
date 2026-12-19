@@ -1754,3 +1754,5 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero-meta2{ font-size:clamp(1.05rem,1.5vw,1.35rem) !important; }
 @media (min-width:900px){ .hero h1{ white-space:pre !important; } }
 .hero h1{ font-size:clamp(1.9rem,3.2vw,3rem) !important; }
+/* v55: keep headline clear of the cans on every screen */
+.hero h1{ font-size:clamp(1.7rem,2.7vw,2.6rem) !important; }
