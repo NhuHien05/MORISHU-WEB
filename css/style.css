@@ -1693,3 +1693,13 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 
 /* v43: contact card without photo */
 .pg-info{ justify-content:center; padding:40px 36px; }
+
+/* v44: contact = 3 info cards row + centered form */
+.pg-contact{ display:block !important; max-width:1000px; }
+.pg-info{ display:grid !important; grid-template-columns:repeat(3,1fr); gap:20px; padding:0 !important; background:none !important; box-shadow:none !important; border-radius:0 !important; min-height:0 !important; overflow:visible; margin-bottom:28px; }
+.pg-info h3{ display:none; }
+.pg-info .pg-crow{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:12px; margin:0 !important; padding:28px 20px; border-radius:24px; color:#fff; background:linear-gradient(135deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 130%); box-shadow:0 12px 30px rgba(15,122,74,.18); }
+.pg-info .pg-crow h4{ color:#FFF6B0 !important; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; margin:0 0 4px; }
+.pg-info .pg-crow p, .pg-info .pg-crow a{ color:#fff !important; margin:0; font-weight:600; }
+.pg-form{ max-width:none; }
+@media (max-width:760px){ .pg-info{ grid-template-columns:1fr; } }
