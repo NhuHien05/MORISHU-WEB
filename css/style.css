@@ -1583,3 +1583,7 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 .pg-cc{ flex-basis:calc((100% - 66px)/4); } @media (max-width:1100px){ .pg-cc{ flex-basis:calc((100% - 22px)/2); } } @media (max-width:640px){ .pg-cc{ flex-basis:100%; } }
 .cv-list{ justify-content:center !important; }
 .cv-list{ grid-template-columns:repeat(4,1fr); max-width:1000px; }
+
+/* v27: natural line wrapping (no forced breaks) */
+h1,h2,h3,.pg-h2,.cv-title{ text-wrap:balance; }
+p,li{ text-wrap:pretty; }
