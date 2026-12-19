@@ -1604,3 +1604,8 @@ p,li{ text-wrap:pretty; }
 .pg-chips .chips span{ padding:9px 18px; border-radius:999px; background:#E8F6EC; color:#0F7A4A; font-weight:600; font-size:.92rem; transition:transform .2s, background .2s, color .2s; }
 .pg-chips .chips span:hover{ transform:translateY(-3px); background:#0F7A4A; color:#fff; }
 .pg-table thead{ background:linear-gradient(90deg,#0F7A4A,#2F8A0C); } .pg-table thead th{ background:none; }
+
+/* v29: mission/vision detail cards */
+.pg-mv{ margin-top:24px; }
+.pg-mvcard{ background:#fff; border:1px solid #DCEFE0; border-radius:24px; padding:30px 32px; box-shadow:0 14px 30px -24px rgba(15,122,74,.45); }
+.pg-mvcard h3{ font-family:"Montserrat",sans-serif; font-weight:800; font-size:1.25rem; color:#0F7A4A; margin:0 0 16px; }
