@@ -1718,3 +1718,6 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (min-width:901px){ .cta-banner.cta-b2b{ padding-left:max(34%,380px) !important; padding-right:clamp(28px,4vw,64px) !important; } }
 .section:has(.cta-b2b) > .container{ padding-left:28px !important; padding-right:28px !important; }
 .section:has(.cta-b2b){ padding:32px 0 36px !important; }
+/* v47: keep banner text clear of the oranges/leaves */
+@media (min-width:901px){ .cta-banner.cta-b2b{ padding-left:max(38%,535px) !important; } }
+@media (min-width:901px) and (max-width:1250px){ .cta-banner.cta-b2b{ background-size:auto 100% !important; padding-left:410px !important; } }
