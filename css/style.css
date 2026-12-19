@@ -1633,3 +1633,10 @@ p,li{ text-wrap:pretty; }
 .pg-info{ display:flex; flex-direction:column; }
 .pg-info .pg-infoimg{ flex:1 1 190px; height:auto; min-height:190px; }
 @media (max-width:1000px){ .pg-info .pg-infoimg{ flex:none; height:190px; } }
+
+/* v34: manufacturing pills, equal 2x2 grid */
+.mfg-feats{ grid-template-columns:repeat(2,1fr) !important; max-width:520px !important; gap:14px !important; }
+.mfg-feats li{ display:block !important; padding:0 !important; }
+.mfg-feats li span{ display:flex !important; align-items:center; justify-content:center; height:54px; padding:0 16px !important; white-space:nowrap; text-align:center; background:linear-gradient(135deg,#E8F6EC,#DCEFE0); border:1px solid #CFE8D6; transition:transform .2s, box-shadow .2s; }
+.mfg-feats li span:hover{ transform:translateY(-3px); box-shadow:0 10px 18px -12px rgba(15,122,74,.5); }
+@media (max-width:480px){ .mfg-feats li span{ white-space:normal; font-size:.85rem; } }
