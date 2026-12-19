@@ -1587,3 +1587,6 @@ footer.site-footer .footer-inner > div + div{ border-left:0 !important; }
 /* v27: natural line wrapping (no forced breaks) */
 h1,h2,h3,.pg-h2,.cv-title{ text-wrap:balance; }
 p,li{ text-wrap:pretty; }
+.mfg-feats{ display:grid !important; grid-template-columns:repeat(2,max-content); gap:12px 14px; justify-content:start; }
+.mfg-feats{ grid-template-columns:repeat(2,1fr) !important; max-width:460px; }
+.mfg-feats li span{ display:block; text-align:center; }
