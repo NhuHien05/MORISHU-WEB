@@ -1627,3 +1627,9 @@ p,li{ text-wrap:pretty; }
 .pg-plist li{ position:relative; padding-left:28px; color:#fff; line-height:1.5; font-weight:500; }
 .pg-plist li::before{ content:"✓"; position:absolute; left:0; top:1px; width:20px; height:20px; border-radius:50%; background:linear-gradient(135deg,#35A168,#96D60A); color:#fff; font-size:.72rem; font-weight:800; display:flex; align-items:center; justify-content:center; }
 .pg-panel::before{ background:linear-gradient(180deg,rgba(6,70,40,0) 12%,rgba(6,70,40,.82) 52%,rgba(6,70,40,.94) 100%); }
+
+/* v33: contact info card and form same height */
+.pg-contact{ align-items:stretch; }
+.pg-info{ display:flex; flex-direction:column; }
+.pg-info .pg-infoimg{ flex:1 1 190px; height:auto; min-height:190px; }
+@media (max-width:1000px){ .pg-info .pg-infoimg{ flex:none; height:190px; } }
