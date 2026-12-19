@@ -1747,3 +1747,5 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero h1{ text-transform:none !important; font-weight:800 !important; font-size:clamp(1.9rem,3.2vw,3rem) !important; line-height:1.12 !important;
   background:none !important; -webkit-text-fill-color:#0B6B3A !important; color:#0B6B3A !important; }
 .hero h1 .hl{ -webkit-text-fill-color:#7FC91C !important; color:#7FC91C !important; }
+/* v53: hero headline uppercase again (keeps lime "Real Fruit") */
+.hero h1{ text-transform:uppercase !important; font-size:clamp(1.7rem,3vw,2.8rem) !important; }
