@@ -1682,3 +1682,11 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-info .pg-infoimg{ flex:none !important; width:320px; height:320px !important; aspect-ratio:1/1 !important; min-height:0 !important; margin:0 auto 24px !important; border-radius:24px !important; box-shadow:0 14px 28px -16px rgba(0,0,0,.45); }
 .pg-info .pg-infoimg img{ object-position:center 30%; }
 @media (max-width:1000px){ .pg-info .pg-infoimg{ width:min(260px,100%); height:auto !important; } }
+
+/* v42: contact card = photo background with details overlaid */
+.pg-info{ position:relative; overflow:hidden; justify-content:flex-end; }
+.pg-info .pg-infoimg{ position:absolute !important; inset:0; width:100% !important; height:100% !important; aspect-ratio:auto !important; margin:0 !important; border-radius:0 !important; box-shadow:none !important; }
+.pg-info .pg-infoimg img{ object-position:center 20%; }
+.pg-info .pg-infoimg::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,70,40,0) 22%,rgba(6,70,40,.82) 52%,rgba(6,70,40,.96) 100%); }
+.pg-info > :not(.pg-infoimg){ position:relative; z-index:2; }
+@media (max-width:1000px){ .pg-info{ min-height:560px; } .pg-info .pg-infoimg{ height:100% !important; } }
