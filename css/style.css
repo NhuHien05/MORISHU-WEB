@@ -1647,3 +1647,13 @@ p,li{ text-wrap:pretty; }
 /* v36: longer hero headline wraps in two balanced lines */
 @media (min-width:900px){ .hero h1{ white-space:normal; max-width:560px; text-wrap:balance; font-size:clamp(1.6rem,2.6vw,2.6rem); } }
 @media (min-width:900px){ .hero h1{ white-space:pre-line; max-width:none; } }
+
+/* v37: photo frames are 1:1 */
+.feat-photo img{ aspect-ratio:1/1; }
+.pg-pcard:not(.pcard-can) .pimg{ aspect-ratio:1/1; }
+.pg-photo img, .pg-fill .pg-photo img{ aspect-ratio:1/1; height:auto; min-height:0; }
+.pg-fill .pg-photo{ height:auto; }
+.pg-fill{ align-items:center; }
+.pg-panel{ aspect-ratio:1/1; min-height:0; }
+.pg-info .pg-infoimg{ flex:none; height:auto; aspect-ratio:1/1; min-height:0; }
+@media (max-width:1000px){ .pg-info .pg-infoimg{ height:auto; aspect-ratio:1/1; } }
