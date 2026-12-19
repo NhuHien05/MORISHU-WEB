@@ -1734,3 +1734,6 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-trust-i p{ margin:0; color:#26281F; font-size:.95rem; line-height:1.5; white-space:pre-line; }
 @media (max-width:900px){ .pg-trust-in{ grid-template-columns:repeat(2,1fr); gap:28px 16px; } .pg-trust-i:last-child{ grid-column:1/-1; } }
 .pg-trust-ic svg{ width:40px; height:40px; }
+/* v49: gradient titles + icon chips in trust strip */
+.pg-trust-i h3{ background:linear-gradient(90deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; width:fit-content; margin:0 auto 6px; }
+.pg-trust-ic{ background:linear-gradient(135deg,#0A7A24 0%,#2F8A0C 55%,#96D60A 120%); color:#fff; box-shadow:0 8px 18px rgba(15,122,74,.22); }
