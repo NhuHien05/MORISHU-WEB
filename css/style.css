@@ -1620,3 +1620,10 @@ p,li{ text-wrap:pretty; }
 .pg-head{ max-width:1100px; }
 .pg-head .pg-sub{ max-width:760px; margin-left:auto; margin-right:auto; }
 @media (min-width:900px){ .pg-head .pg-h2{ white-space:nowrap; } }
+
+/* v32: bullets inside mission/vision panels */
+.pg-panel{ min-height:480px; }
+.pg-plist{ list-style:none; margin:16px 0 0; padding:0; display:grid; gap:8px; }
+.pg-plist li{ position:relative; padding-left:28px; color:#fff; line-height:1.5; font-weight:500; }
+.pg-plist li::before{ content:"✓"; position:absolute; left:0; top:1px; width:20px; height:20px; border-radius:50%; background:linear-gradient(135deg,#35A168,#96D60A); color:#fff; font-size:.72rem; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.pg-panel::before{ background:linear-gradient(180deg,rgba(6,70,40,0) 12%,rgba(6,70,40,.82) 52%,rgba(6,70,40,.94) 100%); }
