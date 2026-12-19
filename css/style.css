@@ -1749,3 +1749,8 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero h1 .hl{ -webkit-text-fill-color:#7FC91C !important; color:#7FC91C !important; }
 /* v53: hero headline uppercase again (keeps lime "Real Fruit") */
 .hero h1{ text-transform:uppercase !important; font-size:clamp(1.7rem,3vw,2.8rem) !important; }
+/* v54: bigger hero headline + subline */
+.hero h1{ font-size:clamp(1.9rem,3.5vw,3.3rem) !important; }
+.hero-meta2{ font-size:clamp(1.05rem,1.5vw,1.35rem) !important; }
+@media (min-width:900px){ .hero h1{ white-space:pre !important; } }
+.hero h1{ font-size:clamp(1.9rem,3.2vw,3rem) !important; }
