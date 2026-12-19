@@ -1590,3 +1590,17 @@ p,li{ text-wrap:pretty; }
 .mfg-feats{ display:grid !important; grid-template-columns:repeat(2,max-content); gap:12px 14px; justify-content:start; }
 .mfg-feats{ grid-template-columns:repeat(2,1fr) !important; max-width:460px; }
 .mfg-feats li span{ display:block; text-align:center; }
+
+/* v28: services comparison table + customization chips */
+.pg-tablewrap{ overflow-x:auto; border-radius:26px; border:1px solid #DCEFE0; background:#fff; box-shadow:0 14px 30px -24px rgba(15,122,74,.45); }
+.pg-table{ width:100%; border-collapse:collapse; min-width:640px; }
+.pg-table th,.pg-table td{ padding:18px 22px; text-align:left; border:0; color:#374151; line-height:1.5; }
+.pg-table thead th{ background:linear-gradient(135deg,#0F7A4A,#2F8A0C); color:#fff; font-family:"Montserrat",sans-serif; font-weight:800; font-size:1.05rem; }
+.pg-table tbody tr:nth-child(even){ background:#F6FBF7; }
+.pg-table tbody th{ font-family:"Montserrat",sans-serif; font-weight:700; color:#0F7A4A; width:20%; }
+.pg-chips{ background:#fff; border:1px solid #DCEFE0; border-radius:28px; padding:32px 30px; box-shadow:0 14px 30px -24px rgba(15,122,74,.45); }
+.pg-chips h3{ font-family:"Montserrat",sans-serif; font-weight:800; font-size:1.3rem; color:#0F7A4A; margin:0 0 18px; }
+.pg-chips .chips{ display:flex; flex-wrap:wrap; gap:10px; }
+.pg-chips .chips span{ padding:9px 18px; border-radius:999px; background:#E8F6EC; color:#0F7A4A; font-weight:600; font-size:.92rem; transition:transform .2s, background .2s, color .2s; }
+.pg-chips .chips span:hover{ transform:translateY(-3px); background:#0F7A4A; color:#fff; }
+.pg-table thead{ background:linear-gradient(90deg,#0F7A4A,#2F8A0C); } .pg-table thead th{ background:none; }
