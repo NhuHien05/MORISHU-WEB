@@ -1703,3 +1703,10 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-info .pg-crow p, .pg-info .pg-crow a{ color:#fff !important; margin:0; font-weight:600; }
 .pg-form{ max-width:none; }
 @media (max-width:760px){ .pg-info{ grid-template-columns:1fr; } }
+
+/* v45: softer contact cards */
+.pg-info .pg-crow{ color:#26281F; background:linear-gradient(180deg,#FFFFFF 0%,#EEF8F0 100%); border:1px solid rgba(15,122,74,.14); box-shadow:0 10px 26px rgba(15,122,74,.08); }
+.pg-info .pg-crow h4{ color:#0F7A4A !important; }
+.pg-info .pg-crow p, .pg-info .pg-crow a{ color:#26281F !important; }
+.pg-info .pg-crow .pg-ic{ background:linear-gradient(135deg,#0F7A4A,#35A168) !important; color:#fff !important; box-shadow:0 6px 14px rgba(15,122,74,.25); }
+.pg-info .pg-crow .pg-ic svg{ stroke:#fff; }
