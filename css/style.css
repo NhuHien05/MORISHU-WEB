@@ -1661,3 +1661,10 @@ p,li{ text-wrap:pretty; }
 /* v38: footer column headings in lime */
 footer.site-footer h4{ color:#C6F062 !important; }
 footer.site-footer h4:hover{ color:#FFF6B0 !important; }
+
+/* v39: bigger related-product cards */
+.pf-mq-card{ width:270px; padding:16px 14px 20px; }
+.pf-mq-img{ height:320px; }
+.pf-mq-img img{ height:94%; }
+.pf-mq-name{ font-size:1rem; }
+@media (max-width:700px){ .pf-mq-card{ width:200px; } .pf-mq-img{ height:240px; } }
