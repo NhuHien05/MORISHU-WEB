@@ -1640,3 +1640,6 @@ p,li{ text-wrap:pretty; }
 .mfg-feats li span{ display:flex !important; align-items:center; justify-content:center; height:54px; padding:0 16px !important; white-space:nowrap; text-align:center; background:linear-gradient(135deg,#E8F6EC,#DCEFE0); border:1px solid #CFE8D6; transition:transform .2s, box-shadow .2s; }
 .mfg-feats li span:hover{ transform:translateY(-3px); box-shadow:0 10px 18px -12px rgba(15,122,74,.5); }
 @media (max-width:480px){ .mfg-feats li span{ white-space:normal; font-size:.85rem; } }
+
+/* v35: hero headline never wraps on desktop */
+@media (min-width:900px){ .hero h1{ white-space:nowrap; font-size:clamp(1.5rem,2.4vw,2.3rem); } }
