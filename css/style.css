@@ -1646,3 +1646,4 @@ p,li{ text-wrap:pretty; }
 
 /* v36: longer hero headline wraps in two balanced lines */
 @media (min-width:900px){ .hero h1{ white-space:normal; max-width:560px; text-wrap:balance; font-size:clamp(1.6rem,2.6vw,2.6rem); } }
+@media (min-width:900px){ .hero h1{ white-space:pre-line; max-width:none; } }
