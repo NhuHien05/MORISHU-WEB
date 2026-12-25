@@ -1902,3 +1902,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
   .hero.s2 .hero-slide2{ position:relative; inset:auto; display:block; aspect-ratio:2172/724; }
   .hero.s2 .hero-slide2 img{ height:100%; object-fit:cover; }
 }
+/* v66 hero slider: no dots; right-edge hover switches slide */
+.hero-dots{ display:none !important; }
+.hero-edge{ position:absolute; top:0; bottom:0; right:0; width:9%; z-index:3; }
+@media (max-width:900px){ .hero-edge{ display:none; } }
