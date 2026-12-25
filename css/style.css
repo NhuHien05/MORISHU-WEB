@@ -1867,3 +1867,12 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-moment-in::after{ bottom:-55% !important; height:60% !important; }
 .pg-why{ padding-top:14px !important; }
 @media (max-width:900px){ .pg-moment-in{ grid-template-columns:1fr !important; } .pg-moment-imgs{ height:clamp(260px,60vw,340px) !important; } .pg-moment-text h2{ margin-left:auto !important; margin-right:auto !important; font-size:clamp(1.6rem,6.5vw,2.2rem) !important; } .pg-moment-swoosh{ margin:0 auto 12px !important; } }
+
+/* v62: "Every moment" evenly spaced frames, no overlap */
+.pg-moment-in{ grid-template-columns:.8fr 1.5fr !important; gap:clamp(16px,2vw,32px) !important; }
+.pg-moment-imgs{ display:grid !important; grid-template-columns:1fr 1.08fr 1fr; gap:clamp(10px,1.2vw,16px); align-items:end; height:auto !important; }
+.pg-moment-imgs .mf{ width:auto !important; margin:0 !important; height:auto !important; aspect-ratio:3/4; transform:skewX(-4deg); border-width:4px; border-radius:22px; }
+.pg-moment-imgs .mf2{ aspect-ratio:3/3.9; transform:skewX(-4deg) translateY(-14px); }
+.pg-moment-imgs .mf img{ width:calc(100% + 24px) !important; margin-left:-12px !important; transform:skewX(4deg); }
+.pg-moment-text h2{ font-size:clamp(1.6rem,2.7vw,2.4rem) !important; }
+@media (max-width:900px){ .pg-moment-in{ grid-template-columns:1fr !important; } .pg-moment-imgs{ max-width:560px; margin:0 auto; } }
