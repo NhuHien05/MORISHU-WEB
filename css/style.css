@@ -2008,3 +2008,9 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (min-width:901px){ .pgr-text{ margin-top:0; padding-top:clamp(40px,4.5vw,70px); } }
 @media (min-width:901px){ .pgr-text{ padding-top:0; padding-bottom:clamp(90px,10vw,140px); } }
 @media (min-width:901px){ .pgr-text{ padding-top:clamp(20px,2.4vw,36px); padding-bottom:clamp(36px,4vw,64px); } }
+/* v73 bigger text */
+.pgr-panel{ grid-template-columns:1.02fr 1.7fr; }
+.pg-refresh .pgr-text h2{ font-size:clamp(1.7rem,2.95vw,2.75rem); }
+.pgr-text p{ font-size:clamp(1.02rem,1.5vw,1.35rem); max-width:24em; }
+@media (max-width:900px){ .pgr-panel{ grid-template-columns:1fr; } .pg-refresh .pgr-text h2{ font-size:clamp(1.7rem,7vw,2.2rem); } .pgr-text p{ font-size:1.05rem; } }
+@media (min-width:901px){ .pgr-panel{ grid-template-columns:.9fr 1.8fr; gap:clamp(8px,1.2vw,18px); } }
