@@ -1820,3 +1820,14 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-rv-av{ width:46px; height:46px; border-radius:50%; object-fit:cover; background:linear-gradient(135deg,#0A7A24,#96D60A); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; flex:0 0 auto; }
 .pg-rv-by b{ font-family:'Montserrat',sans-serif; color:#0F7A4A; display:block; }
 .pg-rv-by small{ color:#6b6e60; }
+
+/* v61: reviews section (hidden until real feedback is added) */
+.pg-reviews[hidden]{ display:none !important; }
+.pg-rv-box{ background:linear-gradient(180deg,#F1FAF2 0%,#E4F5E8 100%); border-radius:28px; padding:clamp(28px,3.5vw,48px) clamp(20px,3vw,44px); }
+.pg-rv-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:24px; }
+.pg-rv-card{ background:#fff; border-radius:22px; padding:22px; box-shadow:0 10px 26px rgba(15,122,74,.08); }
+.pg-rv-stars{ color:#FFC400; letter-spacing:2px; font-size:1.1rem; }
+.pg-rv-quote{ margin:10px 0 16px; color:#26281F; line-height:1.55; }
+.pg-rv-by{ display:flex; align-items:center; gap:12px; }
+.pg-rv-av{ width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,#0A7A24,#96D60A); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; }
+.pg-rv-by b{ font-family:'Montserrat',sans-serif; color:#0F7A4A; }
