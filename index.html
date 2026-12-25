@@ -68,6 +68,23 @@ of <span class="hl">Real Fruit</span></h1>
   <a href="products.html" class="hero-slide2" tabindex="-1" aria-hidden="true">
     <img src="images/hero/banner-14flavors.webp" srcset="images/hero/banner-14flavors-1200.webp 1200w, images/hero/banner-14flavors.webp 2172w" sizes="100vw" width="2172" height="724" alt="MORISHU Fruit Juice, 14 Real Fruit Flavors to Explore" loading="lazy">
   </a>
+  <div class="hero-slide3" aria-hidden="true">
+    <div class="hs3-in">
+      <div class="hs3-text">
+        <div class="hs3-logo"><span class="m">MORISHU<sup>&reg;</sup></span><span class="s">FRUIT JUICE</span></div>
+        <h2 data-en="Refresh Your Day&#10;with <span>MORISHU</span>" data-vi="Sảng khoái ngày mới&#10;cùng <span>MORISHU</span>">Refresh Your Day
+with <span>MORISHU</span></h2>
+        <p data-en="Real fruit juice for a&#10;refreshing and uplifting moment&#10;anytime, anywhere." data-vi="Nước ép trái cây thật cho khoảnh khắc&#10;sảng khoái và tràn đầy năng lượng,&#10;mọi lúc, mọi nơi.">Real fruit juice for a
+refreshing and uplifting moment
+anytime, anywhere.</p>
+      </div>
+      <div class="hs3-imgs">
+        <figure class="f f1"><img src="images/lifestyle/hero3-a.webp" alt="Enjoying MORISHU fruit juice outdoors" width="315" height="500" loading="lazy"></figure>
+        <figure class="f f2"><img src="images/lifestyle/hero3-b.webp" alt="MORISHU Peach fruit juice can with fresh peaches" width="372" height="570" loading="lazy"></figure>
+        <figure class="f f3"><img src="images/lifestyle/hero3-c.webp" alt="Drinking MORISHU fruit juice on a sunny day" width="325" height="500" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
   <div class="hero-edge" aria-hidden="true"></div>
 
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
@@ -273,11 +290,11 @@ for a refreshing boost to your day.</p>
 (function(){
   var hero=document.querySelector('.hero'); if(!hero) return;
   var cur=0, t, lock=false;
-  function show(i){ cur=i; hero.classList.toggle('s2', i===1);
+  function show(i){ cur=i; hero.classList.toggle('s2', i===1); hero.classList.toggle('s3', i===2);
     var s=hero.querySelector('.hero-slide2'); if(s){ s.setAttribute('aria-hidden', i===1?'false':'true'); s.tabIndex=i===1?0:-1; } }
-  function start(){ clearInterval(t); t=setInterval(function(){ show((cur+1)%2); },5000); }
+  function start(){ clearInterval(t); t=setInterval(function(){ show((cur+1)%3); },5000); }
   var edge=hero.querySelector('.hero-edge');
-  if(edge) edge.addEventListener('mouseenter',function(){ if(lock) return; lock=true; show((cur+1)%2); start(); setTimeout(function(){ lock=false; },1200); });
+  if(edge) edge.addEventListener('mouseenter',function(){ if(lock) return; lock=true; show((cur+1)%3); start(); setTimeout(function(){ lock=false; },1200); });
   document.addEventListener('visibilitychange',function(){ if(document.hidden) clearInterval(t); else start(); });
   var im=hero.querySelector('.hero-slide2 img'); if(im){ im.loading='eager'; }
   start();
