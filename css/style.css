@@ -2020,3 +2020,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero-next:hover{ background:#0F7A4A; color:#fff; transform:translateY(-50%) scale(1.06); }
 .hero-next:focus-visible{ outline:3px solid #96D60A; outline-offset:2px; }
 @media (max-width:900px){ .hero-next{ width:36px; height:36px; right:10px; } }
+/* v75 hero arrow: smaller + subtle */
+.hero-next{ width:clamp(30px,2.4vw,36px); height:clamp(30px,2.4vw,36px); background:rgba(255,255,255,.4); color:rgba(15,122,74,.85); box-shadow:none; opacity:.75; }
+.hero-next:hover{ background:rgba(255,255,255,.9); color:#0F7A4A; opacity:1; transform:translateY(-50%); }
+@media (max-width:900px){ .hero-next{ width:28px; height:28px; } }
