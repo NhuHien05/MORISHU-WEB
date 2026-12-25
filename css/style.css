@@ -1908,3 +1908,5 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (max-width:900px){ .hero-edge{ display:none; } }
 /* v67 hero: straight bottom edge (no wave) */
 .hero .wave{ display:none !important; }
+/* v68 hero slider: switch zone on the LEFT edge (not over text) */
+.hero-edge{ right:auto !important; left:0 !important; width:44px !important; }
