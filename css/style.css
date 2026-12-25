@@ -2005,3 +2005,4 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
   .pgr-imgs{ justify-content:center; }
   .pgr-f{ border-width:3px; }
 }
+@media (min-width:901px){ .pgr-text{ margin-top:0; padding-top:clamp(40px,4.5vw,70px); } }
