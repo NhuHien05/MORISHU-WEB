@@ -1808,3 +1808,15 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .mf-b{ width:clamp(140px,18.5vw,265px); height:clamp(240px,30vw,400px); }
 .mf-c{ width:clamp(120px,16.5vw,235px); height:clamp(190px,24vw,320px); margin-left:-8px; }
 @media (max-width:900px){ .pg-moment-in{ grid-template-columns:1fr !important; gap:20px !important; text-align:center; } .pg-moment-text .eyebrow{ justify-content:center; } .pg-moment-text p{ margin-left:auto; margin-right:auto; } .mf-a,.mf-c{ width:26vw; height:38vw; } .mf-b{ width:30vw; height:46vw; } }
+
+/* v61: customer reviews layout (kept in a comment in index.html until real reviews exist) */
+.pg-reviews{ padding:clamp(24px,3vw,40px) 0 clamp(40px,5vw,64px) !important; }
+.pg-reviews-box{ background:linear-gradient(180deg,#F1FAF2 0%,#E4F5E8 100%); border-radius:28px; padding:clamp(28px,3.5vw,48px) clamp(18px,2.6vw,36px); }
+.pg-reviews-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; margin-top:26px; }
+.pg-rv{ background:#fff; border-radius:22px; padding:20px 20px 18px; box-shadow:0 10px 26px rgba(15,122,74,.08); display:flex; flex-direction:column; gap:12px; }
+.pg-rv-stars{ color:#F5B700; letter-spacing:2px; font-size:1.05rem; }
+.pg-rv q{ quotes:"\201C" "\201D"; color:#26281F; font-size:.95rem; line-height:1.5; flex:1; }
+.pg-rv-by{ display:flex; align-items:center; gap:12px; }
+.pg-rv-av{ width:46px; height:46px; border-radius:50%; object-fit:cover; background:linear-gradient(135deg,#0A7A24,#96D60A); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; flex:0 0 auto; }
+.pg-rv-by b{ font-family:'Montserrat',sans-serif; color:#0F7A4A; display:block; }
+.pg-rv-by small{ color:#6b6e60; }
