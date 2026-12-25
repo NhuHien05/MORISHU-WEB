@@ -68,6 +68,7 @@ of <span class="hl">Real Fruit</span></h1>
   <a href="products.html" class="hero-slide2" tabindex="-1" aria-hidden="true">
     <img src="images/hero/banner-14flavors.webp" srcset="images/hero/banner-14flavors-1200.webp 1200w, images/hero/banner-14flavors.webp 2172w" sizes="100vw" width="2172" height="724" alt="MORISHU Fruit Juice, 14 Real Fruit Flavors to Explore" loading="lazy">
   </a>
+  <button type="button" class="hero-next" aria-label="Next banner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <div class="hero-edge" aria-hidden="true"></div>
 
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
@@ -276,6 +277,7 @@ with <span class="g">MORISHU</span></h2>
   function show(i){ cur=i; hero.classList.toggle('s2', i===1);
     var s=hero.querySelector('.hero-slide2'); if(s){ s.setAttribute('aria-hidden', i===1?'false':'true'); s.tabIndex=i===1?0:-1; } }
   function start(){ clearInterval(t); t=setInterval(function(){ show((cur+1)%2); },5000); }
+  var nx=hero.querySelector('.hero-next'); if(nx) nx.addEventListener('click',function(){ show((cur+1)%2); start(); });
   var edge=hero.querySelector('.hero-edge');
   if(edge) edge.addEventListener('mouseenter',function(){ if(lock) return; lock=true; show((cur+1)%2); start(); setTimeout(function(){ lock=false; },1200); });
   document.addEventListener('visibilitychange',function(){ if(document.hidden) clearInterval(t); else start(); });

@@ -2014,3 +2014,9 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pgr-text p{ font-size:clamp(1.02rem,1.5vw,1.35rem); max-width:24em; }
 @media (max-width:900px){ .pgr-panel{ grid-template-columns:1fr; } .pg-refresh .pgr-text h2{ font-size:clamp(1.7rem,7vw,2.2rem); } .pgr-text p{ font-size:1.05rem; } }
 @media (min-width:901px){ .pgr-panel{ grid-template-columns:.9fr 1.8fr; gap:clamp(8px,1.2vw,18px); } }
+/* v74 hero next arrow (right) */
+.hero-next{ position:absolute; right:clamp(14px,2.2vw,36px); top:50%; transform:translateY(-50%); z-index:4; width:clamp(40px,3.6vw,54px); height:clamp(40px,3.6vw,54px); padding:0; border:0; border-radius:50%; background:rgba(255,255,255,.88); color:#0F7A4A; display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,.18); transition:background .25s, color .25s, transform .25s; }
+.hero-next svg{ width:48%; height:48%; display:block; }
+.hero-next:hover{ background:#0F7A4A; color:#fff; transform:translateY(-50%) scale(1.06); }
+.hero-next:focus-visible{ outline:3px solid #96D60A; outline-offset:2px; }
+@media (max-width:900px){ .hero-next{ width:36px; height:36px; right:10px; } }
