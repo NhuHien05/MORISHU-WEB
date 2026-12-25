@@ -1756,3 +1756,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero h1{ font-size:clamp(1.9rem,3.2vw,3rem) !important; }
 /* v55: keep headline clear of the cans on every screen */
 .hero h1{ font-size:clamp(1.7rem,2.7vw,2.6rem) !important; }
+/* v56: home products heading on one line */
+@media (min-width:700px){ #products .section-head h2, .section-head.center h2{ white-space:nowrap; max-width:none; } }
+.feat-section .section-head.center{ max-width:none !important; width:100%; }
+.feat-section .section-head.center h2{ margin-left:auto; margin-right:auto; }
