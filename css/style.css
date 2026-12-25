@@ -1766,3 +1766,13 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pg-trust-ic svg{ width:30px; height:30px; }
 .pg-trust-i h3{ font-size:.98rem; margin-bottom:4px; }
 .pg-trust-i p{ font-size:.86rem; line-height:1.45; }
+
+/* v58: home "Every moment" lifestyle section */
+.pg-moment{ padding:clamp(40px,5vw,72px) 0 !important; }
+.pg-moment-in{ display:grid; grid-template-columns:1.35fr 1fr; gap:clamp(24px,3vw,48px); align-items:center; }
+.pg-moment-imgs{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.pg-moment-imgs img{ width:100%; aspect-ratio:3/4; height:auto; object-fit:cover; border-radius:26px; box-shadow:0 12px 28px rgba(15,122,74,.14); }
+.pg-moment-text .pg-h2{ text-align:left; margin:6px 0 12px; font-size:clamp(1.6rem,2.6vw,2.3rem); }
+.pg-moment-text p{ margin:0; color:#4a4d3f; font-size:1.02rem; line-height:1.6; max-width:420px; }
+@media (max-width:900px){ .pg-moment-in{ grid-template-columns:1fr; } .pg-moment-text{ text-align:center; } .pg-moment-text .pg-h2{ text-align:center; } .pg-moment-text p{ margin:0 auto; } }
+@media (max-width:560px){ .pg-moment-imgs{ grid-template-columns:1fr 1fr 1fr; gap:8px; } .pg-moment-imgs img{ border-radius:16px; } }
