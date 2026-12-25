@@ -1760,3 +1760,9 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (min-width:700px){ #products .section-head h2, .section-head.center h2{ white-space:nowrap; max-width:none; } }
 .feat-section .section-head.center{ max-width:none !important; width:100%; }
 .feat-section .section-head.center h2{ margin-left:auto; margin-right:auto; }
+/* v57: smaller trust strip */
+.pg-trust{ padding:26px 0 28px !important; }
+.pg-trust-ic{ width:58px; height:58px; margin-bottom:10px; }
+.pg-trust-ic svg{ width:30px; height:30px; }
+.pg-trust-i h3{ font-size:.98rem; margin-bottom:4px; }
+.pg-trust-i p{ font-size:.86rem; line-height:1.45; }
