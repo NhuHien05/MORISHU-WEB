@@ -2024,3 +2024,6 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero-next{ width:clamp(30px,2.4vw,36px); height:clamp(30px,2.4vw,36px); background:rgba(255,255,255,.4); color:rgba(15,122,74,.85); box-shadow:none; opacity:.75; }
 .hero-next:hover{ background:rgba(255,255,255,.9); color:#0F7A4A; opacity:1; transform:translateY(-50%); }
 @media (max-width:900px){ .hero-next{ width:28px; height:28px; } }
+/* v76 About hero: leafy background */
+.pl-hero.pg-hero-about{ background:#F6F9E8 url(../images/cta/about-bg.webp) no-repeat center center / cover; }
+@media (max-width:900px){ .pl-hero.pg-hero-about{ background-image:url(../images/cta/about-bg-1100.webp); background-size:cover; background-position:center; } .pl-hero.pg-hero-about::before{ background:rgba(255,255,255,.35); } }
