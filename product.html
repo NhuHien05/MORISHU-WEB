@@ -116,6 +116,7 @@
 </footer>
 
 
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 <script>
 (function(){
@@ -132,11 +133,15 @@
   setT(document.getElementById('pfIntro'),'Made from carefully selected '+en.toLowerCase()+' and filled fresh into a 500ml can. 100% fruit juice, not from concentrate, with no added preservatives.','Làm từ '+vi.toLowerCase()+' tuyển chọn kỹ lưỡng, rót tươi vào lon 500ml. 100% nước ép trái cây, không từ nước ép cô đặc, không chất bảo quản.');
   setT(document.getElementById('fl2'),en,vi);
   document.title=en+' Juice — MORISHU';
+  (function(){var PF=window.MORISHU_PF||{title:{},intro:{}},D=window.MORISHU_I18N||{};
+    ['fr','zh','ar','ko','ja'].forEach(function(L){var f=(D[L]&&D[L][en])||en;
+      [['pfTitle','title'],['pfCrumb','title'],['pfIntro','intro']].forEach(function(p){var el=document.getElementById(p[0]);if(el&&PF[p[1]][L])el.setAttribute('data-'+L,PF[p[1]][L].replace('{f}',f));});});})();
   var others=keys.filter(function(x){return x!==k;}),i=keys.indexOf(k);
   others=others.slice(others.indexOf(keys[(i+1)%keys.length])).concat(others.slice(0,others.indexOf(keys[(i+1)%keys.length])));
   function card(kk){return '<a class="pf-mq-card" href="product.html?flavor='+kk+'"><span class="pf-mq-img"><img src="images/products/'+kk+'.webp" alt="MORISHU '+F[kk][0]+' fruit juice" width="530" height="1279" loading="lazy"></span><span class="pf-mq-name" data-en="'+F[kk][0]+'" data-vi="'+F[kk][1]+'">'+F[kk][0]+'</span></a>';}
   function row(list,cls){var h=list.map(card).join('');return '<div class="pf-mq '+cls+'"><div class="pf-mq-track">'+h+h+'</div></div>';}
   document.getElementById('pfRel').innerHTML=row(others,'to-left');
+  if(window.MorishuLang)window.MorishuLang.apply();
 })();
 </script>
 </body>

@@ -2102,3 +2102,22 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .hero-bg,.hero-slide2 img,.hero .hero-bg{ animation:none!important; transform:none!important; }
 .pg-panel:hover > img,.pg-photo:hover img,.feat-card:hover .feat-photo img,.pl-hero *,.pg-story-bn *{ transform:none; }
 .pg-panel:hover > img,.pg-photo:hover img{ transform:none!important; }
+/* v87: language selector dropdown + CJK / Arabic typography + RTL */
+.lang-dd{ position:relative; }
+.lang-menu{ position:absolute; top:calc(100% + 8px); right:0; min-width:150px; margin:0; padding:6px; list-style:none; background:#fff; border:1px solid rgba(15,122,74,.18); border-radius:16px; box-shadow:0 18px 40px -16px rgba(15,60,40,.35); display:none; z-index:200; }
+.lang-dd.open .lang-menu{ display:block; }
+.lang-menu li{ margin:0; }
+.lang-menu button{ display:block; width:100%; text-align:start; background:none; border:0; border-radius:10px; padding:9px 14px; font:500 .92rem/1.2 'Inter',sans-serif; color:#26281F; cursor:pointer; }
+.lang-menu button:hover{ background:#E8F6EC; }
+.lang-menu button[aria-current="true"]{ background:#0F7A4A; color:#fff; }
+html[lang="zh"] body, html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3, html[lang="zh"] h4, html[lang="zh"] .btn, html[lang="zh"] a{ font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif; }
+html[lang="ja"] body, html[lang="ja"] h1, html[lang="ja"] h2, html[lang="ja"] h3, html[lang="ja"] h4, html[lang="ja"] .btn, html[lang="ja"] a{ font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif; }
+html[lang="ko"] body, html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3, html[lang="ko"] h4, html[lang="ko"] .btn, html[lang="ko"] a{ font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif; }
+html[lang="ar"] body, html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4, html[lang="ar"] .btn, html[lang="ar"] a{ font-family:"Geeza Pro","Segoe UI","Noto Sans Arabic","Tahoma",sans-serif; }
+html[lang="zh"] *, html[lang="ja"] *, html[lang="ko"] *, html[lang="ar"] *{ letter-spacing:normal!important; }
+html[lang="zh"] h1,html[lang="zh"] h2,html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ko"] h1,html[lang="ko"] h2{ font-weight:800; word-break:keep-all; }
+html[dir="rtl"] .lang-menu{ right:auto; left:0; }
+html[dir="rtl"] body{ text-align:right; }
+/* RTL: keep photographic banners composed as designed */
+html[dir="rtl"] .hero-grid, html[dir="rtl"] .pl-hero > .container, html[dir="rtl"] .pg-story-bn .psb-card{ direction:ltr; }
+html[dir="rtl"] .hero-grid > *, html[dir="rtl"] .pl-hero > .container > *, html[dir="rtl"] .pg-story-bn .psb-text{ direction:rtl; text-align:right; }
