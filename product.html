@@ -56,7 +56,7 @@
       <b id="pfCrumb"></b>
     </nav>
     <div class="pd-grid">
-      <div class="pd-gallery"><div class="pd-stage"><img id="pdMain" src="images/products/orange.webp" alt="MORISHU fruit juice" width="530" height="1280"></div><div class="pd-thumbs" id="pdThumbs"></div></div>
+      <div class="pd-gallery"><div class="pd-stage"><img id="pdMain" src="images/products/orange.webp" alt="MORISHU fruit juice" width="530" height="1280"></div></div>
       <div class="pd-info">
         <div class="eyebrow story-eyebrow"><span data-en="MORISHU FRUIT JUICE" data-vi="MORISHU FRUIT JUICE">MORISHU FRUIT JUICE</span></div>
         <h1 class="pd-title" id="pfTitle"></h1>
@@ -127,12 +127,6 @@
   function lang(){try{return localStorage.getItem('morishu-lang')||'en';}catch(e){return 'en';}}
   function setT(el,e,v){el.setAttribute('data-en',e);el.setAttribute('data-vi',v);el.innerHTML=lang()==='vi'?v:e;}
   var img=document.getElementById('pdMain'); img.src='images/products/'+k+'.webp'; img.alt='MORISHU '+en+' fruit juice 500ml can';
-  (function(){var box=document.getElementById('pdThumbs'); if(!box) return;
-    var items=[['','Front','Mặt trước'],['-back','Nutrition & Ingredients','Thành phần dinh dưỡng']];
-    box.innerHTML=items.map(function(it,i){return '<button type="button" class="pd-thumb'+(i?'':' on')+'" data-src="images/products/'+k+it[0]+'.webp"><img src="images/products/'+k+it[0]+'.webp" alt="" width="53" height="128" loading="lazy"><span data-en="'+it[1].replace(/&/g,'&amp;')+'" data-vi="'+it[2]+'">'+it[1].replace(/&/g,'&amp;')+'</span></button>';}).join('');
-    box.addEventListener('click',function(e){var b=e.target.closest('.pd-thumb'); if(!b) return; box.querySelectorAll('.pd-thumb').forEach(function(x){x.classList.toggle('on',x===b);});
-      img.classList.add('swap'); setTimeout(function(){img.src=b.getAttribute('data-src'); img.classList.remove('swap');},160);});
-  })();
   setT(document.getElementById('pfTitle'),'MORISHU '+en+' Juice','MORISHU Nước ép '+vi);
   document.title='MORISHU '+en+' Juice 500ml Can | 100% Fruit Juice from Vietnam';
   setT(document.getElementById('pfCrumb'),'MORISHU '+en+' Juice','MORISHU Nước ép '+vi);
@@ -142,6 +136,74 @@
   (function(){var PF=window.MORISHU_PF||{title:{},intro:{}},D=window.MORISHU_I18N||{};
     ['fr','zh','ar','ko','ja'].forEach(function(L){var f=(D[L]&&D[L][en])||en;
       [['pfTitle','title'],['pfCrumb','title'],['pfIntro','intro']].forEach(function(p){var el=document.getElementById(p[0]);if(el&&PF[p[1]][L])el.setAttribute('data-'+L,PF[p[1]][L].replace('{f}',f));});});})();
+  /* Nutrition + ingredients (values as printed on the can label) */
+  (function(){
+    var N={ /* cal, sodium, carb, fiber, sugars, added, protein : [per 240 mL, per 500 mL can] */
+      orange:[[100,210],[45,95],[24,50],[2,4],[22,46],[12,25],[1,2]],
+      'passion-fruit':[[170,210],[10,25],[40,84],[9,18],[32,66],[12,25],[2,4]],
+      banana:[[140,290],[45,95],[33,70],[2,5],[31,65],[12,25],[1,2]],
+      watermelon:[[80,160],[30,60],[19,39],[0,1],[18,38],[12,25],[1,1]],
+      coconut:[[60,130],[70,140],[15,32],[1,2],[14,30],[11,24],[1,1]],
+      tamarind:[[100,210],[0,null],[25,52],[0,1],[24,51],[12,25],[0,1]],
+      soursop:[[120,250],[30,60],[29,60],[3,6],[26,54],[12,25],[1,2]],
+      mangosteen:[[120,240],[30,60],[29,60],[2,3],[27,56],[12,25],[0,1]],
+      grape:[[110,240],[55,115],[28,58],[1,2],[27,57],[12,25],[1,1]],
+      pineapple:[[100,210],[20,45],[24,50],[1,3],[23,48],[12,25],[1,2]],
+      lychee:[[110,230],[55,115],[27,56],[1,2],[26,54],[12,25],[1,1]],
+      mango:[[110,220],[45,95],[26,54],[1,3],[25,51],[12,25],[1,1]],
+      peach:[[90,180],[30,60],[21,44],[1,3],[20,42],[12,25],[1,2]],
+      guava:[[120,260],[30,60],[29,60],[5,10],[24,50],[12,25],[2,5]]
+    };
+    var T={ /* ingredient terms: en, vi */
+      sc:['sugarcane','đường mía'],su:['sugar','đường'],as:['ascorbic acid','axit ascorbic'],
+      dun:['natural color (from Dunaliella salina extract)','màu tự nhiên (từ chiết xuất Dunaliella salina)'],
+      lyc:['natural lycopene color (from tomato extract)','màu lycopene tự nhiên (từ chiết xuất cà chua)'],
+      red:['natural red coloring (from beetroot, roselle and apple extracts)','màu đỏ tự nhiên (từ chiết xuất củ dền, atiso đỏ và táo)'],
+      blue:['natural blue color (from blue corn concentrate powder)','màu xanh tự nhiên (từ bột cô đặc ngô xanh)']
+    };
+    var J={orange:'cam',mango:'xoài','passion-fruit':'chanh dây',peach:'đào',coconut:'dừa',soursop:'mãng cầu',mangosteen:'măng cụt',tamarind:'me',guava:'ổi',watermelon:'dưa hấu',banana:'chuối',pineapple:'thơm',grape:'nho',lychee:'vải'};
+    var recipe={ /* j = juice, p = pulp */
+      orange:'j p sc as dun',mango:'j p sc as dun','passion-fruit':'j sc as dun',peach:'j p as sc dun',coconut:'j sc as',soursop:'j p sc as',
+      mangosteen:'j sc as',tamarind:'j sc as',guava:'j p sc as lyc red',watermelon:'j sc as lyc red',banana:'j sc as dun',pineapple:'j p sc as dun',
+      grape:'j su as red blue',lychee:'j sc as'};
+    function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+    function ing(){var parts=recipe[k].split(' '),e=[],v=[];
+      parts.forEach(function(p){
+        if(p==='j'){e.push(en.toLowerCase()+' juice');v.push('nước '+vi.toLowerCase());}
+        else if(p==='p'){e.push(en.toLowerCase()+' pulp');v.push('cùi '+vi.toLowerCase());}
+        else {e.push(T[p][0]);v.push(T[p][1]);}});
+      return [cap(e.join(', '))+'.',cap(v.join(', '))+'.'];}
+    var d=N[k]; if(!d) return;
+    function pair(x,u){return x[0]+' '+u+' / '+(x[1]===null?'\u2013':x[1]+' '+u);}
+    var rows=[
+      ['Nutrition facts','Thông tin dinh dưỡng','Per 240 mL serving / per 500 mL can','Mỗi khẩu phần 240 mL / mỗi lon 500 mL',1],
+      ['Serving size','Khẩu phần','240 mL, about 2 servings per can','240 mL, khoảng 2 khẩu phần mỗi lon'],
+      ['Calories','Năng lượng',pair(d[0],'kcal'),null],
+      ['Total fat','Tổng chất béo','0 g / 0 g',null],
+      ['Cholesterol','Cholesterol','0 mg / 0 mg',null],
+      ['Sodium','Natri',pair(d[1],'mg'),null],
+      ['Total carbohydrate','Tổng carbohydrate',pair(d[2],'g'),null],
+      ['Dietary fiber','Chất xơ',pair(d[3],'g'),null],
+      ['Total sugars','Tổng đường',pair(d[4],'g'),null],
+      ['Added sugars','Đường bổ sung',pair(d[5],'g'),null],
+      ['Protein','Chất đạm',pair(d[6],'g'),null]
+    ];
+    var tail=[
+      ['Ingredients','Thành phần',ing()[0],ing()[1],1],
+      ['Storage','Bảo quản','Best served chilled. Shake well before opening. Store in a cool, dry place away from direct sunlight. Refrigerate after opening.','Ngon nhất khi uống lạnh. Lắc đều trước khi mở. Bảo quản nơi khô mát, tránh ánh nắng trực tiếp. Bảo quản lạnh sau khi mở.',1]
+    ];
+    function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;');}
+    function mk(r){var plain=r[3]===null;
+      var dd=plain?'<span>'+r[2]+'</span>':'<span data-en="'+esc(r[2])+'" data-vi="'+esc(r[3])+'">'+r[2]+'</span>';
+      return '<div class="pf-row'+(r[4]?' pf-full':'')+'"><dt data-en="'+esc(r[0])+'" data-vi="'+esc(r[1])+'">'+r[0]+'</dt><dd>'+dd+'</dd></div>';}
+    var dl=document.querySelector('.pf-2col'); if(!dl) return;
+    var rowsEl=[].slice.call(dl.children), cert=null;
+    rowsEl.forEach(function(r){var t=r.querySelector('dt'); if(t&&t.getAttribute('data-en')==='Certifications') cert=r;});
+    var tmp=document.createElement('div'); tmp.innerHTML=rows.map(mk).join('');
+    while(tmp.firstChild) dl.insertBefore(tmp.firstChild,cert);
+    tmp.innerHTML=tail.map(mk).join('');
+    while(tmp.firstChild) dl.appendChild(tmp.firstChild);
+  })();
   var others=keys.filter(function(x){return x!==k;}),i=keys.indexOf(k);
   others=others.slice(others.indexOf(keys[(i+1)%keys.length])).concat(others.slice(0,others.indexOf(keys[(i+1)%keys.length])));
   function card(kk){return '<a class="pf-mq-card" href="product.html?flavor='+kk+'"><span class="pf-mq-img"><img src="images/products/'+kk+'.webp" alt="MORISHU '+F[kk][0]+' fruit juice" width="530" height="1279" loading="lazy"></span><span class="pf-mq-name" data-en="'+F[kk][0]+'" data-vi="'+F[kk][1]+'">'+F[kk][0]+'</span></a>';}

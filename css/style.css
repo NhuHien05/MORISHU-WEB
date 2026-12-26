@@ -2134,14 +2134,9 @@ html[dir="rtl"] .hero-grid > *, html[dir="rtl"] .pl-hero > .container > *, html[
 }
 /* v90: taller home banner */
 @media (min-width:901px){ .hero{ height:clamp(500px,36.6vw,700px)!important; } }
-/* v91: product gallery thumbnails (front / nutrition) */
-.pd-thumbs{ display:flex; justify-content:center; gap:14px; margin-top:16px; }
-.pd-thumb{ display:flex; align-items:center; gap:10px; padding:8px 16px 8px 10px; background:#fff; border:1.5px solid #DCEFE0; border-radius:999px; cursor:pointer; font:600 .86rem/1.2 'Inter',sans-serif; color:#26281F; transition:border-color .2s, background .2s; }
-.pd-thumb img{ height:44px; width:auto; border-radius:6px; }
-.pd-thumb:hover{ border-color:#96D60A; }
-.pd-thumb.on{ border-color:#0F7A4A; background:#E8F6EC; color:#0F7A4A; }
-@media (max-width:520px){ .pd-thumbs{ gap:8px; } .pd-thumb{ padding:6px 12px 6px 8px; font-size:.78rem; } }
-.pd-gallery .pd-thumbs{ width:100%; flex-wrap:wrap; }
-.pd-thumb{ flex:0 0 auto; white-space:nowrap; width:auto!important; max-width:none!important; box-sizing:border-box; height:auto; }
-.pd-thumb img{ width:auto!important; max-width:none!important; height:44px!important; }
-.pd-thumb span{ white-space:nowrap; }
+
+/* v92: product details table now carries nutrition + ingredients */
+.pf-2col .pf-full{ border-bottom:1px solid #E6F2E9 !important; }
+.pf-2col .pf-full:last-child{ border-bottom:0 !important; }
+.pf-2col .pf-full dd span{ line-height:1.6; }
+.pf-2col .pf-row{ border-right:0 !important; }
