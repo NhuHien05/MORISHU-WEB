@@ -2057,8 +2057,3 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  }
 }
 @media (min-width:901px){ .pl-hero.pg-hero-about p{ max-width:min(440px,33vw)!important; } }
-/* v82: smaller square photos on About */
-@media (min-width:901px){
- body .pg-photo,body .pg-panel{ width:min(100%,440px)!important; max-width:440px!important; aspect-ratio:1/1; margin-left:auto; margin-right:auto; justify-self:center; align-self:center; }
- body .pg-photo img,body .pg-panel img{ width:100%!important; height:100%!important; object-fit:cover; aspect-ratio:1/1; }
-}
