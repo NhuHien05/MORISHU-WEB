@@ -2098,3 +2098,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  .pg-story-bn .psb-text{ position:relative; width:100%; }
 }
 .pg-story-bn .psb-h2{ margin-top:0!important; }
+/* v86: banners and page photos never zoom */
+.hero-bg,.hero-slide2 img,.hero .hero-bg{ animation:none!important; transform:none!important; }
+.pg-panel:hover > img,.pg-photo:hover img,.feat-card:hover .feat-photo img,.pl-hero *,.pg-story-bn *{ transform:none; }
+.pg-panel:hover > img,.pg-photo:hover img{ transform:none!important; }
