@@ -2064,3 +2064,10 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  .pg-story .pg-text{ max-width:500px; }
  .pg-story .pg-text p{ font-size:1.02rem; line-height:1.8; }
 }
+/* v82: Our story layout */
+@media (min-width:1001px){
+ .pg-story .pg-split{ grid-template-columns:minmax(0,470px) minmax(0,540px)!important; justify-content:center!important; gap:clamp(48px,5.5vw,84px)!important; align-items:center!important; }
+ .pg-story .pg-photo{ width:100%!important; max-width:470px!important; }
+ .pg-story .pg-text .pg-h2{ font-size:clamp(2.1rem,3.2vw,2.7rem)!important; margin-bottom:18px!important; }
+ .pg-story .pg-text p{ font-size:1.08rem!important; line-height:1.8!important; margin:0 0 16px!important; }
+}
