@@ -2195,3 +2195,11 @@ html[dir=rtl] .cart-panel{ right:auto; left:0; transform:translateX(-100%); } ht
 .pd-cta .pd-add{ background:#fff; }
 @media (max-width:900px){ .header-actions{ gap:10px; } .cart-btn{ width:38px; height:38px; } }
 .pd-cta .pd-add.done{ background:#0F7A4A; color:#fff; border-color:#0F7A4A; }
+
+/* v95: bigger product images on cards, bolder add-to-cart */
+.pl-img{ aspect-ratio:1/1.14 !important; padding:6px !important; }
+.pl-img img{ height:calc(100% - 8px) !important; filter:drop-shadow(0 14px 14px rgba(15,122,74,.2)); }
+.card-add, .pd-cta .pd-add{ background:linear-gradient(90deg,#0A7A24 0%,#2F8A0C 50%,#96D60A 100%) !important; color:#fff !important; border:0 !important; font-weight:700; letter-spacing:.01em; box-shadow:0 8px 18px rgba(47,138,12,.32); transition:transform .25s ease, box-shadow .25s ease, filter .25s ease; }
+.card-add{ padding:12px 30px !important; font-size:.92rem !important; margin-top:10px; }
+.card-add:hover, .pd-cta .pd-add:hover{ transform:translateY(-2px); box-shadow:0 12px 24px rgba(47,138,12,.4); filter:saturate(1.1); }
+.card-add.done, .pd-cta .pd-add.done{ background:#0F7A4A !important; }
