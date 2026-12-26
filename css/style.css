@@ -2097,3 +2097,4 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  .pg-story-bn .psb-card::before{ content:""; position:absolute; inset:0; background:rgba(255,255,255,.78); }
  .pg-story-bn .psb-text{ position:relative; width:100%; }
 }
+.pg-story-bn .psb-h2{ margin-top:0!important; }
