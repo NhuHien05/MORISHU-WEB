@@ -2036,3 +2036,11 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (max-width:900px){ .pl-hero.pg-hero-prod{ background-image:url(../images/cta/products-bg-1100.webp); background-position:78% center; min-height:0; } .pl-hero.pg-hero-prod::before{ background:rgba(255,255,255,.8); } }
 @media (min-width:901px){ .pl-hero.pg-hero-prod p{ max-width:min(430px,33vw); } }
 @media (min-width:901px){ .pl-hero.pg-hero-prod{ min-height:clamp(400px,32vw,540px); padding:36px 0 clamp(80px,8vw,120px); } }
+/* v79 Services hero background (text left like About/Products) */
+.pl-hero.pg-hero-serv{ background:#F2FAEA url(../images/cta/services-bg.webp) no-repeat center center / cover; }
+@media (min-width:901px){ .pl-hero.pg-hero-serv{ min-height:clamp(400px,32vw,540px); padding:36px 0 clamp(70px,7vw,110px); } .pl-hero.pg-hero-serv p{ max-width:min(460px,34vw); } }
+@media (max-width:900px){ .pl-hero.pg-hero-serv{ background-image:url(../images/cta/services-bg-1100.webp); background-position:68% center; min-height:0; } .pl-hero.pg-hero-serv::before{ background:rgba(255,255,255,.8); } }
+@media (min-width:901px){ .pl-hero.pg-hero-serv{ padding:clamp(70px,6.6vw,100px) 0 clamp(50px,5vw,80px); } .pl-hero.pg-hero-serv h1{ max-width:min(520px,38vw); font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.12; } }
+.pl-hero.pg-hero-serv{ background-position:right center; }
+.pl-hero.pg-hero-serv .pd-crumbs a, .pl-hero.pg-hero-serv .pd-crumbs span{ text-shadow:0 0 5px #fff,0 0 8px #fff,0 0 10px #fff; }
+@media (max-width:900px){ .pl-hero.pg-hero-serv{ background-position:68% center; } }
