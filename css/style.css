@@ -2121,3 +2121,6 @@ html[dir="rtl"] body{ text-align:right; }
 /* RTL: keep photographic banners composed as designed */
 html[dir="rtl"] .hero-grid, html[dir="rtl"] .pl-hero > .container, html[dir="rtl"] .pg-story-bn .psb-card{ direction:ltr; }
 html[dir="rtl"] .hero-grid > *, html[dir="rtl"] .pl-hero > .container > *, html[dir="rtl"] .pg-story-bn .psb-text{ direction:rtl; text-align:right; }
+/* v88: Our Story heading may wrap in longer languages */
+.pg-story-bn .psb-h2{ white-space:normal!important; display:block!important; width:fit-content; max-width:100%; font-size:clamp(2rem,3.4vw,3rem)!important; line-height:1.15!important; }
+.pg-story-bn .psb-sw{ margin-top:10px!important; }
