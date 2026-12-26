@@ -2035,3 +2035,4 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pl-hero.pg-hero-prod{ background:#F6F8F1 url(../images/cta/products-bg.webp) no-repeat center center / cover; min-height:clamp(360px,29vw,520px); }
 @media (max-width:900px){ .pl-hero.pg-hero-prod{ background-image:url(../images/cta/products-bg-1100.webp); background-position:78% center; min-height:0; } .pl-hero.pg-hero-prod::before{ background:rgba(255,255,255,.8); } }
 @media (min-width:901px){ .pl-hero.pg-hero-prod p{ max-width:min(430px,33vw); } }
+@media (min-width:901px){ .pl-hero.pg-hero-prod{ min-height:clamp(400px,32vw,540px); padding:36px 0 clamp(80px,8vw,120px); } }
