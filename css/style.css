@@ -2049,3 +2049,10 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 @media (min-width:901px){ .pl-hero.pg-hero-contact{ min-height:clamp(380px,30vw,520px); padding:44px 0 clamp(60px,6vw,100px); } .pl-hero.pg-hero-contact p{ max-width:min(520px,42vw); } }
 @media (max-width:900px){ .pl-hero.pg-hero-contact{ background-image:url(../images/cta/contact-bg-1100.webp); background-position:right center; min-height:0; } .pl-hero.pg-hero-contact::before{ background:rgba(255,255,255,.7); } }
 @media (min-width:901px){ .pl-hero.pg-hero-contact p{ max-width:min(520px,38vw); } }
+/* v81: all page heroes share the About Us hero height */
+@media (min-width:901px){
+ .pl-hero.pg-hero-about,.pl-hero.pg-hero-prod,.pl-hero.pg-hero-serv,.pl-hero.pg-hero-contact{
+  height:clamp(360px,29vw,520px)!important; min-height:clamp(360px,29vw,520px)!important;
+  box-sizing:border-box; display:flex; flex-direction:column; justify-content:center; padding-top:0!important; padding-bottom:clamp(24px,3vw,44px)!important; overflow:hidden;
+ }
+}
