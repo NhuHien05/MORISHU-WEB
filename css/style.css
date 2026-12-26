@@ -2071,3 +2071,18 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  .pg-story .pg-text .pg-h2{ font-size:clamp(2.1rem,3.2vw,2.7rem)!important; margin-bottom:18px!important; }
  .pg-story .pg-text p{ font-size:1.08rem!important; line-height:1.8!important; margin:0 0 16px!important; }
 }
+/* v84: Our Story banner */
+.pg-story-bn{ position:relative; background:#F4FAEA url(../images/story/story-bg.webp) no-repeat left bottom/cover; min-height:clamp(420px,38vw,620px); display:flex; align-items:center; padding:clamp(40px,5vw,70px) 0 clamp(70px,7vw,110px); }
+.pg-story-bn .container{ width:100%; display:flex; justify-content:flex-end; }
+.pg-story-bn .psb-text{ width:min(50%,560px); margin-right:clamp(0px,2vw,30px); }
+.pg-story-bn .psb-eye{ display:flex; align-items:center; gap:18px; font:800 .92rem/1 'Montserrat',sans-serif; letter-spacing:.1em; color:#0F7A4A; }
+.pg-story-bn .psb-eye::after{ content:""; height:2px; width:clamp(90px,12vw,200px); background:#0F7A4A; }
+.pg-story-bn .psb-h2{ font:800 clamp(2.3rem,4vw,3.4rem)/1.1 'Montserrat',sans-serif; margin:14px 0 0; background:linear-gradient(90deg,#0A7A24,#2F8A0C 55%,#96D60A); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; white-space:nowrap; display:inline-block; }
+.pg-story-bn .psb-sw{ display:block; width:min(300px,60%); height:14px; margin:6px 0 20px; }
+.pg-story-bn p{ font:400 clamp(1rem,1.25vw,1.12rem)/1.65 'Inter',sans-serif; color:#1E2A4A; margin:0 0 18px; }
+@media (max-width:900px){
+ .pg-story-bn{ background-image:url(../images/story/story-bg-1100.webp); background-position:25% center; padding:60px 0 90px; }
+ .pg-story-bn::before{ content:""; position:absolute; inset:0; background:rgba(255,255,255,.78); }
+ .pg-story-bn .container{ position:relative; justify-content:flex-start; }
+ .pg-story-bn .psb-text{ width:100%; margin:0; }
+}
