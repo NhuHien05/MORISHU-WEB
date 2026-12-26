@@ -2027,3 +2027,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 /* v76 About hero: leafy background */
 .pl-hero.pg-hero-about{ background:#F6F9E8 url(../images/cta/about-bg.webp) no-repeat center center / cover; }
 @media (max-width:900px){ .pl-hero.pg-hero-about{ background-image:url(../images/cta/about-bg-1100.webp); background-size:cover; background-position:center; } .pl-hero.pg-hero-about::before{ background:rgba(255,255,255,.35); } }
+/* v77 About hero: orchard + cans background */
+.pl-hero.pg-hero-about{ background-position:center center; min-height:clamp(360px,29vw,520px); }
+@media (max-width:900px){ .pl-hero.pg-hero-about{ min-height:0; background-position:70% center; } .pl-hero.pg-hero-about::before{ background:rgba(255,255,255,.55); } }
+@media (max-width:900px){ .pl-hero.pg-hero-about::before{ background:rgba(255,255,255,.8); } }
