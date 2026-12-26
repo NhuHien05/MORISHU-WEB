@@ -2086,3 +2086,14 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
  .pg-story-bn .container{ position:relative; justify-content:flex-start; }
  .pg-story-bn .psb-text{ width:100%; margin:0; }
 }
+/* v85: Our Story banner inside the boxed container */
+.pg-story-bn{ background:none!important; min-height:0!important; display:block!important; padding:clamp(40px,5vw,70px) 0!important; }
+.pg-story-bn::before{ display:none!important; }
+.pg-story-bn .container{ display:block!important; }
+.pg-story-bn .psb-card{ position:relative; border-radius:28px; overflow:hidden; background:#F4FAEA url(../images/story/story-bg.webp) no-repeat left bottom/cover; min-height:clamp(380px,32vw,500px); display:flex; align-items:center; justify-content:flex-end; padding:clamp(36px,4vw,56px) clamp(24px,4vw,64px) clamp(60px,6vw,90px); box-shadow:0 22px 44px -26px rgba(15,122,74,.35); }
+.pg-story-bn .psb-text{ width:min(50%,540px); margin:0!important; }
+@media (max-width:900px){
+ .pg-story-bn .psb-card{ background-image:url(../images/story/story-bg-1100.webp); background-position:25% center; justify-content:flex-start; }
+ .pg-story-bn .psb-card::before{ content:""; position:absolute; inset:0; background:rgba(255,255,255,.78); }
+ .pg-story-bn .psb-text{ position:relative; width:100%; }
+}
