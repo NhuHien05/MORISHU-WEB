@@ -2044,3 +2044,7 @@ footer.site-footer h4:hover{ color:#FFF6B0 !important; }
 .pl-hero.pg-hero-serv{ background-position:right center; }
 .pl-hero.pg-hero-serv .pd-crumbs a, .pl-hero.pg-hero-serv .pd-crumbs span{ text-shadow:0 0 5px #fff,0 0 8px #fff,0 0 10px #fff; }
 @media (max-width:900px){ .pl-hero.pg-hero-serv{ background-position:68% center; } }
+/* v80 Contact hero background */
+.pl-hero.pg-hero-contact{ background:#F6FBF0 url(../images/cta/contact-bg.webp) no-repeat right center / cover; }
+@media (min-width:901px){ .pl-hero.pg-hero-contact{ min-height:clamp(380px,30vw,520px); padding:44px 0 clamp(60px,6vw,100px); } .pl-hero.pg-hero-contact p{ max-width:min(520px,42vw); } }
+@media (max-width:900px){ .pl-hero.pg-hero-contact{ background-image:url(../images/cta/contact-bg-1100.webp); background-position:right center; min-height:0; } .pl-hero.pg-hero-contact::before{ background:rgba(255,255,255,.7); } }
