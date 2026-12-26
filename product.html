@@ -56,7 +56,7 @@
       <b id="pfCrumb"></b>
     </nav>
     <div class="pd-grid">
-      <div class="pd-gallery"><div class="pd-stage"><img id="pdMain" src="images/products/orange.webp" alt="MORISHU fruit juice" width="530" height="1279"></div></div>
+      <div class="pd-gallery"><div class="pd-stage"><img id="pdMain" src="images/products/orange.webp" alt="MORISHU fruit juice" width="530" height="1280"></div><div class="pd-thumbs" id="pdThumbs"></div></div>
       <div class="pd-info">
         <div class="eyebrow story-eyebrow"><span data-en="MORISHU FRUIT JUICE" data-vi="MORISHU FRUIT JUICE">MORISHU FRUIT JUICE</span></div>
         <h1 class="pd-title" id="pfTitle"></h1>
@@ -127,6 +127,12 @@
   function lang(){try{return localStorage.getItem('morishu-lang')||'en';}catch(e){return 'en';}}
   function setT(el,e,v){el.setAttribute('data-en',e);el.setAttribute('data-vi',v);el.innerHTML=lang()==='vi'?v:e;}
   var img=document.getElementById('pdMain'); img.src='images/products/'+k+'.webp'; img.alt='MORISHU '+en+' fruit juice 500ml can';
+  (function(){var box=document.getElementById('pdThumbs'); if(!box) return;
+    var items=[['','Front','Mặt trước'],['-back','Nutrition & Ingredients','Thành phần dinh dưỡng']];
+    box.innerHTML=items.map(function(it,i){return '<button type="button" class="pd-thumb'+(i?'':' on')+'" data-src="images/products/'+k+it[0]+'.webp"><img src="images/products/'+k+it[0]+'.webp" alt="" width="53" height="128" loading="lazy"><span data-en="'+it[1].replace(/&/g,'&amp;')+'" data-vi="'+it[2]+'">'+it[1].replace(/&/g,'&amp;')+'</span></button>';}).join('');
+    box.addEventListener('click',function(e){var b=e.target.closest('.pd-thumb'); if(!b) return; box.querySelectorAll('.pd-thumb').forEach(function(x){x.classList.toggle('on',x===b);});
+      img.classList.add('swap'); setTimeout(function(){img.src=b.getAttribute('data-src'); img.classList.remove('swap');},160);});
+  })();
   setT(document.getElementById('pfTitle'),'MORISHU '+en+' Juice','MORISHU Nước ép '+vi);
   document.title='MORISHU '+en+' Juice 500ml Can | 100% Fruit Juice from Vietnam';
   setT(document.getElementById('pfCrumb'),'MORISHU '+en+' Juice','MORISHU Nước ép '+vi);
