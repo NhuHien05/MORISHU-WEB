@@ -71,6 +71,9 @@ of <span class="hl">Real Fruit</span></h1>
   <a href="products.html" class="hero-slide3b" tabindex="-1" aria-hidden="true">
     <img src="images/hero/banner-3.webp" srcset="images/hero/banner-3-1200.webp 1200w, images/hero/banner-3.webp 2172w" sizes="100vw" width="2172" height="724" alt="MORISHU Fruit Juice Drink cans: coconut, lychee, orange, apple and mango" loading="lazy">
   </a>
+  <a href="products.html" class="hero-slide4" tabindex="-1" aria-hidden="true">
+    <img src="images/hero/banner-4.webp" srcset="images/hero/banner-4-1200.webp 1200w, images/hero/banner-4.webp 2172w" sizes="100vw" width="2172" height="790" alt="MORISHU Fruit Juice Drink cans: coconut, lychee, orange, apple and mango with fresh fruit" loading="lazy">
+  </a>
   <button type="button" class="hero-next" aria-label="Next banner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <div class="hero-edge" aria-hidden="true"></div>
 
@@ -278,15 +281,15 @@ with <span class="g">MORISHU</span></h2>
 (function(){
   var hero=document.querySelector('.hero'); if(!hero) return;
   var cur=0, t, lock=false;
-  var N=3;
-  function show(i){ cur=i; hero.classList.toggle('s2', i===1); hero.classList.toggle('s3', i===2);
-    [['.hero-slide2',1],['.hero-slide3b',2]].forEach(function(p){ var s=hero.querySelector(p[0]); if(s){ s.setAttribute('aria-hidden', i===p[1]?'false':'true'); s.tabIndex=i===p[1]?0:-1; } }); }
+  var N=4;
+  function show(i){ cur=i; hero.classList.toggle('s2', i===1); hero.classList.toggle('s3', i===2); hero.classList.toggle('s4', i===3);
+    [['.hero-slide2',1],['.hero-slide3b',2],['.hero-slide4',3]].forEach(function(p){ var s=hero.querySelector(p[0]); if(s){ s.setAttribute('aria-hidden', i===p[1]?'false':'true'); s.tabIndex=i===p[1]?0:-1; } }); }
   function start(){ clearInterval(t); t=setInterval(function(){ show((cur+1)%N); },5000); }
   var nx=hero.querySelector('.hero-next'); if(nx) nx.addEventListener('click',function(){ show((cur+1)%N); start(); });
   var edge=hero.querySelector('.hero-edge');
   if(edge) edge.addEventListener('mouseenter',function(){ if(lock) return; lock=true; show((cur+1)%N); start(); setTimeout(function(){ lock=false; },1200); });
   document.addEventListener('visibilitychange',function(){ if(document.hidden) clearInterval(t); else start(); });
-  hero.querySelectorAll('.hero-slide2 img,.hero-slide3b img').forEach(function(im){ im.loading='eager'; });
+  hero.querySelectorAll('.hero-slide2 img,.hero-slide3b img,.hero-slide4 img').forEach(function(im){ im.loading='eager'; });
   start();
 })();
 </script>
